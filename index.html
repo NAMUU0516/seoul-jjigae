@@ -115,7 +115,6 @@
       <div class="controls">
         <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" />
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
-        <button class="chip-btn" id="officialBtn" type="button">공식 지정만</button>
         <button class="chip-btn saved-chip" id="savedFilterBtn" type="button">📌 찜 0</button>
         <button class="chip-btn visited-chip" id="visitedFilterBtn" type="button">👣 다녀옴 0</button>
       </div>
@@ -158,7 +157,6 @@
       document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
-      document.getElementById('officialBtn').textContent = en ? 'Official' : '공식 지정만';
       document.getElementById('stripNote').textContent = en ? 'Cheapest first · Closed at bottom' : '싼 순서 정렬 · 휴무는 맨 아래';
       document.getElementById('appFoot').innerHTML = en
         ? '<b>Note</b> · Front badges show objective facts only (hours, holidays, price). <b>📌 Save · 👣 Visited</b> stay privately on your phone with no login required. Tap <b>Google Maps ↗</b> for English directions &amp; reviews.'
@@ -280,8 +278,7 @@
     }
 
     document.getElementById('searchInput').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
-    document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); });
-    document.getElementById('officialBtn').addEventListener('click', e => { onlyOfficial = !onlyOfficial; e.target.classList.toggle('active', onlyOfficial); render(); });
+    document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); }); e.target.classList.toggle('active', onlyOfficial); render(); });
     document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; render(); });
     document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; render(); });
     document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('jjigae_lang',LANG);}catch(_){} buildGuNav(); render(); });
