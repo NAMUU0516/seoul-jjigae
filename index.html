@@ -175,7 +175,7 @@
     function buildGuNav() {
       const gus = [...new Set(ALL_SHOPS.map(s => s.gu))];
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?'All':'전체'} · ${ALL_SHOPS.length}</button>` +
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?gus.length+' districts':gus.length+'개 구'} · ${ALL_SHOPS.length}</button>` +
         gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
