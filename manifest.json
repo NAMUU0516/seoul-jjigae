@@ -2,7 +2,7 @@
   "name": "찌개값 · 서울 한끼",
   "short_name": "찌개값",
   "description": "찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.",
-  "start_url": "/seoul-jjigae/",
+  "start_url": "/seoul-jjigae/?v=3",
   "scope": "/seoul-jjigae/",
   "display": "standalone",
   "background_color": "#f6f1e7",
