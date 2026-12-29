@@ -1,0 +1,25 @@
+{
+  "name": "찌개값 · 서울 한끼",
+  "short_name": "찌개값",
+  "description": "찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.",
+  "start_url": "/seoul-jjigae/",
+  "scope": "/seoul-jjigae/",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f6f1e7",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/seoul-jjigae/"
+}
