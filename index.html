@@ -357,8 +357,8 @@
     const isOfficial = s => /미쉐린|백반기행|착한가격|백년가게|미래유산|모범음식점/.test((s.badge||'') + ' ' + (s.verdict||'') + ' ' + (s.sources||[]).map(x=>x.label).join(' '));
 
         let activeCity = '서울';
-    const CITY_ORDER = ['서울','부산','대구','대전','광주','인천','전주','고양·일산'];
-    const CITY_EN = {'서울':'Seoul','부산':'Busan','대구':'Daegu','대전':'Daejeon','광주':'Gwangju','인천':'Incheon','전주':'Jeonju','고양·일산':'Goyang'};
+    const CITY_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
+    const CITY_EN = {'서울':'Seoul','부산':'Busan','대구':'Daegu','인천':'Incheon','광주':'Gwangju','대전':'Daejeon','울산':'Ulsan','세종':'Sejong','경기':'Gyeonggi','강원':'Gangwon','충북':'Chungbuk','충남':'Chungnam','전북':'Jeonbuk','전남':'Jeonnam','경북':'Gyeongbuk','경남':'Gyeongnam','제주':'Jeju'};
     function cityLabel(c){ return LANG==='en' ? (CITY_EN[c]||c) : c; }
     function buildCityNav() {
       const present = new Set(ALL_SHOPS.map(s => s.city || '서울'));
