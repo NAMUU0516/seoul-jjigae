@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>찌개값 · 서울 한끼</title>
+  <title>찌개값 · 전국 한끼</title>
   <meta name="theme-color" content="#f3efe6" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="국밥값" />
@@ -191,7 +191,7 @@
   <main class="app">
     <header class="receipt-head">
       <div class="head-top">
-        <h1 class="title" id="appTitle">찌개값 · 서울 한끼</h1>
+        <h1 class="title" id="appTitle">찌개값 · 전국 한끼</h1>
         <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
           <div class="count-pill mono" id="countPill">25개 구 · 237곳</div>
           <button class="search-toggle" id="searchToggleBtn" type="button" aria-label="검색" title="검색">🔍</button>
@@ -336,7 +336,7 @@
       document.documentElement.lang = en ? 'en' : 'ko';
       const lb = document.getElementById('langBtn');
       if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
-      document.getElementById('appTitle').textContent = en ? 'Seoul Jjigae Guide' : '찌개값 · 서울 한끼';
+      document.getElementById('appTitle').textContent = en ? 'Seoul Jjigae Guide' : '찌개값 · 전국 한끼';
       document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
