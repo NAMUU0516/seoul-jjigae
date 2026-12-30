@@ -207,7 +207,7 @@
 <body>
   <div class="splash-cover" id="splashCover" aria-hidden="true">
     <img class="splash-icon" src="icon-192.png" alt="찌개값.">
-    <div class="splash-sub">서울 25개 구 219곳<br>먼저 다녀온 이의 정직한 한 끼</div>
+    <div class="splash-sub">서울 25개 구 · 고양·일산 226곳<br>먼저 다녀온 이의 정직한 한 끼</div>
   </div>
   <script>
     (function(){
@@ -223,7 +223,7 @@
       <div class="head-top">
         <h1 class="title" id="appTitle">찌개값 · 서울 한끼</h1>
         <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
-          <div class="count-pill mono" id="countPill">25개 구 · 219곳</div>
+          <div class="count-pill mono" id="countPill">25개 구 · 226곳</div>
           <button class="search-toggle" id="searchToggleBtn" type="button" aria-label="검색" title="검색">🔍</button>
           <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
         </div>
@@ -251,7 +251,7 @@
   <div class="backdrop" id="backdrop" role="dialog" aria-modal="true"><div class="sheet" id="sheetBody"></div></div>
   <script>
     const DAYS = [{key:'mon',label:'월',en:'Mon'},{key:'tue',label:'화',en:'Tue'},{key:'wed',label:'수',en:'Wed'},{key:'thu',label:'목',en:'Thu'},{key:'fri',label:'금',en:'Fri'},{key:'sat',label:'토',en:'Sat'},{key:'sun',label:'일',en:'Sun'}];
-    const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
+    const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','고양·일산': 'Goyang·Ilsan', '강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
     const guLabel = g => (LANG==='en' ? (GU_EN[g]||g) : g);
     function kindEn(k) {
       if (!k) return 'Korean Stew';

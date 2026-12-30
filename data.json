@@ -6009,5 +6009,229 @@
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
     "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gy_jj_0",
+    "name": "(김치) 찌개찌개",
+    "sub": "김치찌개 9,000원 · 경기도 고양시 덕양구 화정2동 1000-1",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 9,000원 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:30 · 화요일: 오전 10:30 ~ 오후 8:30 …",
+    "menu": "화정2동 · 김치찌개 9,000원 9,000원 (공공데이터 기준)",
+    "tel": "+82 31-938-0636",
+    "mapUrl": "https://maps.google.com/?cid=2824744555531263515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=2824744555531263515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "good",
+    "kind": "김치찌개 9,000원",
+    "dong": "화정2동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "월요일: 오전 10:30 ~ 오후 8:30 · 화요일: 오전 10:30 ~ 오후 8:30 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩9,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_1",
+    "name": "놀부부대찌개&철판구이 화정점",
+    "sub": "부대찌개 · 경기도 고양시 덕양구 화정동 981",
+    "price": 10000,
+    "priceText": "부대찌개 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 부대찌개 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일 · 화요일: 오전 9:00 ~ 오후 5:00 …",
+    "menu": "화정동 · 부대찌개 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-938-1144",
+    "mapUrl": "https://maps.google.com/?cid=11844406047066581564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=11844406047066581564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "부대찌개",
+    "dong": "화정동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "월요일: 휴무일 · 화요일: 오전 9:00 ~ 오후 5:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_2",
+    "name": "북촌순두부, 북촌쭈꾸미",
+    "sub": "순두부, 주꾸미 · 고양시 흥도로 416",
+    "price": 10000,
+    "priceText": "순두부, 주꾸미 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 순두부, 주꾸미 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.8/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "고양 · 순두부, 주꾸미 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13164115451887107364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=13164115451887107364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "순두부, 주꾸미",
+    "dong": "고양",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "Check hours before visiting",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_3",
+    "name": "의정부부대찌개",
+    "sub": "부대찌개 · 경기도 고양시 일산서구 일산동 525-16",
+    "price": 10000,
+    "priceText": "부대찌개 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 부대찌개 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.1/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "일산동 · 부대찌개 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-977-5434",
+    "mapUrl": "https://maps.google.com/?cid=7736958251241090576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=7736958251241090576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "부대찌개",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_4",
+    "name": "일산부대찌개",
+    "sub": "부대찌개 · 경기도 고양시 일산동구 위너스 장백로 194 21",
+    "price": 10000,
+    "priceText": "부대찌개 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 부대찌개 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 3.7/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "일산동 · 부대찌개 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-811-0345",
+    "mapUrl": "https://maps.google.com/?cid=7115896023172413986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=7115896023172413986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "부대찌개",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_5",
+    "name": "훼미리부대찌개&곱창 일산대화점",
+    "sub": "부대찌개 · 경기도 고양시 일산서구 성저로38번길 61",
+    "price": 10000,
+    "priceText": "부대찌개 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 부대찌개 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.3/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "고양 · 부대찌개 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-917-8885",
+    "mapUrl": "https://maps.google.com/?cid=511667887013727149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=511667887013727149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "부대찌개",
+    "dong": "고양",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_jj_6",
+    "name": "북창동순두부일산장항점",
+    "sub": "순두부 · 경기도 고양시 일산동구 정발산로 38",
+    "price": 10000,
+    "priceText": "순두부 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 순두부 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 3.5/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00 · 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "일산동 · 순두부 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-902-2045",
+    "mapUrl": "https://maps.google.com/?cid=13754160924287487971&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=13754160924287487971&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "순두부",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5",
+    "enHours": "월요일: 오전 10:00 ~ 오후 10:00 · 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
   }
 ]
