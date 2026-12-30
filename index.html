@@ -125,6 +125,28 @@
 .controls { display: flex; flex-wrap: nowrap; gap: 6px; }
 .controls .chip-btn { flex: 1 1 0; min-width: 0; white-space: nowrap; padding: 8px 4px; font-size: 12px; text-align: center; overflow: hidden; text-overflow: ellipsis; }
 
+
+/* === 4×3 후기즙 도장판 + 실시간 집계 === */
+.juice-box { margin: 12px 0 12px; padding: 12px; border: 1.5px solid var(--line); border-radius: 12px; background: #faf5ea; }
+.juice-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; gap: 6px; }
+.juice-title { font-size: 13px; font-weight: 800; color: var(--ink); }
+.juice-limit { font-size: 11px; color: #7a7266; }
+.juice-group { margin-top: 8px; }
+.juice-glabel { font-size: 11px; font-weight: 700; color: #6e6559; margin-bottom: 5px; }
+.juice-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+.juice-btn {
+  appearance: none; background: #fffdf8; border: 1.2px solid #d6cbb8; color: var(--ink);
+  border-radius: 8px; padding: 7px 4px; font-size: 11px; font-weight: 600; line-height: 1.2;
+  cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  min-width: 0; word-break: keep-all; text-align: center;
+}
+.juice-btn .jc { font-size: 10px; font-weight: 800; color: #8c8172; }
+.juice-btn.on { background: #1c1914; color: #f6f1e7; border-color: #1c1914; }
+.juice-btn.on .jc { color: #f2c97d; }
+.juice-btn.soft.on { background: #8f3a2e; border-color: #8f3a2e; color: #fffaf4; }
+.juice-btn.soft.on .jc { color: #ffd9c7; }
+.juice-msg { font-size: 11px; color: #8f3a2e; text-align: center; margin-top: 6px; min-height: 15px; }
+
 </style>
 </head>
 <body>
@@ -169,6 +191,68 @@
       for (const [ko, en] of pairs) if (k.includes(ko)) return en;
       return 'Korean Stew';
     }
+    
+    // === Supabase 통합 실시간 익명 집계 (찜 · 다녀옴 · 4×3 후기즙) ===
+    const SB_URL = 'https://grusgiiaiqetlkhpoevg.supabase.co';
+    const SB_KEY = 'sb_publishable_ZmDDVDpUo_7gd7oGtOt7Ug_b5YIWde0';
+    const SB_APP = 'jjigae';
+    const STATS_MAP = {};
+    const JUICE_GROUPS = [
+      { labelKo: '1 · 맛과 식감 (첫 숟갈)', labelEn: '1 · Taste & Texture', soft: false, items: [
+        ['s1','간이 딱 떨어짐','Balanced'],
+        ['s2','건더기 튼실','Hearty'],
+        ['s3','속이 확 풀림','Comforting']
+      ]},
+      { labelKo: '2 · 만족감 (비운 뒤)', labelEn: '2 · Satisfaction', soft: false, items: [
+        ['m1','제값 하는 한 끼','Fair price'],
+        ['m2','돈이 안 아까움','Worth more'],
+        ['m3','빈 그릇이 뿌듯','Full & happy']
+      ]},
+      { labelKo: '3 · 식문화적 울림 (마음)', labelEn: '3 · Culture & Memory', soft: false, items: [
+        ['c1','세월이 녹아 있음','Timeless'],
+        ['c2','누구 데려오고 싶음','Share-worthy'],
+        ['c3','이 집은 지켜져야','Must keep']
+      ]},
+      { labelKo: '4 · 섬세한 아쉬움 (균형)', labelEn: '4 · Subtle Notes', soft: true, items: [
+        ['r1','국물 온도·간 아쉬움','Salt / temp'],
+        ['r2','반찬·곁들임 아쉬움','Side dishes'],
+        ['r3','여운이 남지 않음','Low echo']
+      ]}
+    ];
+    const getMyTags = sid => {
+      try { return new Set(JSON.parse(localStorage.getItem(SB_APP + '_tags_' + sid) || '[]')); } catch(_) { return new Set(); }
+    };
+    const saveMyTags = (sid, set) => {
+      try { localStorage.setItem(SB_APP + '_tags_' + sid, JSON.stringify([...set])); } catch(_) {}
+    };
+    async function loadAllStats() {
+      try {
+        const res = await fetch(`${SB_URL}/rest/v1/shop_stats?app=eq.${encodeURIComponent(SB_APP)}&select=shop_id,saves,visits,tags`, {
+          headers: { apikey: SB_KEY }
+        });
+        if (!res.ok) return;
+        const rows = await res.json();
+        rows.forEach(r => { STATS_MAP[r.shop_id] = { saves: r.saves||0, visits: r.visits||0, tags: r.tags||{} }; });
+      } catch(_) {}
+    }
+    async function bumpStat(shopId, kind, delta) {
+      try {
+        const res = await fetch(`${SB_URL}/rest/v1/rpc/bump_stat`, {
+          method: 'POST',
+          headers: { apikey: SB_KEY, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ p_app: SB_APP, p_shop_id: String(shopId), p_kind: kind, p_delta: delta })
+        });
+        if (!res.ok) return null;
+        const row = await res.json();
+        if (row && row.shop_id) {
+          STATS_MAP[row.shop_id] = { saves: row.saves||0, visits: row.visits||0, tags: row.tags||{} };
+          return STATS_MAP[row.shop_id];
+        }
+      } catch(_) {}
+      return null;
+    }
+    loadAllStats();
+
     let LANG = 'ko';
     try { if (localStorage.getItem('jjigae_lang') === 'en') LANG = 'en'; } catch(_) {}
     let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, onlySaved = false, onlyVisited = false, query = '', dayIdx = 2;
@@ -290,6 +374,22 @@
           <button class="mark-btn visited ${VISITED.has(p.id)?'on':''}" type="button" id="toggleVisitBtn">${VISITED.has(p.id)?(en?'👣 Visited':'👣 다녀왔어요'):(en?'👣 Check-in':'👣 가봤어요')}</button>
         </div>
         <div class="sheet-save-note">${en ? "No login needed · saved on this phone" : "로그인 필요 없어요 · 누르면 이 폰에 바로 저장돼요"}</div>
+        <div class="juice-box" id="juiceBox">
+          <div class="juice-head">
+            <span class="juice-title">${en ? 'Taste Notes (No Login)' : '후기즙 도장판 (로그인 없음)'}</span>
+            <span class="juice-limit" id="juiceLimit">${en ? `${getMyTags(p.id).size}/3 picked` : `${getMyTags(p.id).size}/3 선택`}</span>
+          </div>
+          ${JUICE_GROUPS.map(g => `<div class="juice-group">
+            <div class="juice-glabel">${en ? g.labelEn : g.labelKo}</div>
+            <div class="juice-grid">${g.items.map(([k,ko,eng]) => {
+              const st = STATS_MAP[p.id] || { tags: {} };
+              const cnt = (st.tags && st.tags[k]) || 0;
+              const on = getMyTags(p.id).has(k);
+              return `<button type="button" class="juice-btn ${g.soft?'soft':''} ${on?'on':''}" data-jkey="${k}"><span>${en?eng:ko}</span><span class="jc" data-jcnt="${k}">${cnt}</span></button>`;
+            }).join('')}</div>
+          </div>`).join('')}
+          <div class="juice-msg" id="juiceMsg"></div>
+        </div>
         <div class="verify-row">
           <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">${en?"Kakao Map":"카카오맵"}</a>
           <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">${en?"Naver":"네이버"}</a>
@@ -300,16 +400,55 @@
           ${hasPolle ? '<div class="polle-note">${en?"Polle app needed for full photos on mobile":"뽈레 앱이 없으면 웹에선 사진이 제한돼요"}</div>' : ''}
         </div>`;
       document.getElementById('toggleSaveBtn').addEventListener('click', e => {
-        if (SAVED.has(p.id)) SAVED.delete(p.id); else SAVED.add(p.id);
+        const wasOn = SAVED.has(p.id);
+        if (wasOn) SAVED.delete(p.id); else SAVED.add(p.id);
         saveSet('jjigae_saved', SAVED);
+        bumpStat(p.id, 'saves', wasOn ? -1 : 1).then(st => { if (st) { const b=document.getElementById('toggleSaveBtn'); if(b) b.textContent = (SAVED.has(p.id)?(en?'📌 Saved':'📌 찜해 둠'):(en?'📌 Save':'📌 찜하기')) + ' ' + st.saves; } });
         const on = SAVED.has(p.id);
         e.currentTarget.classList.toggle('on', on);
         e.currentTarget.textContent = on ? (en?'📌 Saved':'📌 찜해 둠') : (en?'📌 Save':'📌 찜하기');
         render();
       });
+      
+      const jbox = document.getElementById('juiceBox');
+      if (jbox) {
+        jbox.querySelectorAll('[data-jkey]').forEach(btn => {
+          btn.addEventListener('click', async () => {
+            const k = btn.getAttribute('data-jkey');
+            const msgEl = document.getElementById('juiceMsg');
+            const limEl = document.getElementById('juiceLimit');
+            const mine = getMyTags(p.id);
+            let delta = 1;
+            if (mine.has(k)) {
+              mine.delete(k); delta = -1;
+              if (msgEl) msgEl.textContent = '';
+            } else {
+              if (mine.size >= 3) {
+                if (msgEl) msgEl.textContent = en ? 'You can pick up to 3 notes.' : '최대 3개까지 고를 수 있어요! 하나를 취소하고 눌러 주세요.';
+                return;
+              }
+              mine.add(k); delta = 1;
+              if (msgEl) msgEl.textContent = '';
+            }
+            saveMyTags(p.id, mine);
+            btn.classList.toggle('on', mine.has(k));
+            if (limEl) limEl.textContent = en ? `${mine.size}/3 picked` : `${mine.size}/3 선택`;
+            const st = await bumpStat(p.id, k, delta);
+            if (st && st.tags) {
+              jbox.querySelectorAll('[data-jcnt]').forEach(c => {
+                const tk = c.getAttribute('data-jcnt');
+                c.textContent = (st.tags[tk] || 0);
+              });
+            }
+          });
+        });
+      }
+
       document.getElementById('toggleVisitBtn').addEventListener('click', e => {
-        if (VISITED.has(p.id)) VISITED.delete(p.id); else VISITED.add(p.id);
+        const wasV = VISITED.has(p.id);
+        if (wasV) VISITED.delete(p.id); else VISITED.add(p.id);
         saveSet('jjigae_visited', VISITED);
+        bumpStat(p.id, 'visits', wasV ? -1 : 1).then(st => { if (st) { const b=document.getElementById('toggleVisitBtn'); if(b) b.textContent = (VISITED.has(p.id)?(en?'👣 Visited':'👣 다녀왔어요'):(en?'👣 Check-in':'👣 가봤어요')) + ' ' + st.visits; } });
         const on = VISITED.has(p.id);
         e.currentTarget.classList.toggle('on', on);
         e.currentTarget.textContent = on ? (en?'👣 Visited':'👣 다녀왔어요') : (en?'👣 Check-in':'👣 가봤어요');
