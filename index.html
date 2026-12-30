@@ -293,13 +293,14 @@
     }
     async function submitNote(shopId, body) {
       try {
-        const res = await fetch(`${SB_URL}/rest/v1/rpc/add_note`, {
+        const res = await fetch(`${SB_URL}/rest/v1/shop_notes`, {
           method: 'POST',
-          headers: { apikey: SB_KEY, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ p_app: SB_APP, p_shop_id: String(shopId), p_body: body })
+          headers: { apikey: SB_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
+          body: JSON.stringify({ app: SB_APP, shop_id: String(shopId), body: body })
         });
         if (!res.ok) return { err: await res.text() };
-        return { row: await res.json() };
+        const rows = await res.json();
+        return { row: rows && rows[0] ? rows[0] : { body } };
       } catch(e) { return { err: String(e) }; }
     }
     async function flagNote(noteId) {
