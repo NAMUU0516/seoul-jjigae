@@ -376,8 +376,8 @@
         <div class="sheet-save-note">${en ? "No login needed · saved on this phone" : "로그인 필요 없어요 · 누르면 이 폰에 바로 저장돼요"}</div>
         <div class="juice-box" id="juiceBox">
           <div class="juice-head">
-            <span class="juice-title">${en ? 'Taste Notes (No Login)' : '후기즙 도장판 (로그인 없음)'}</span>
-            <span class="juice-limit" id="juiceLimit">${en ? `${getMyTags(p.id).size}/3 picked` : `${getMyTags(p.id).size}/3 선택`}</span>
+            <span class="juice-title">${en ? 'Memory of the Meal' : '밥값의 기억'}</span>
+            <span class="juice-limit" id="juiceLimit">${en ? `Real diners · ${getMyTags(p.id).size}/3` : `먹어 본 사람 · ${getMyTags(p.id).size}/3`}</span>
           </div>
           ${JUICE_GROUPS.map(g => `<div class="juice-group">
             <div class="juice-glabel">${en ? g.labelEn : g.labelKo}</div>
@@ -432,7 +432,7 @@
             }
             saveMyTags(p.id, mine);
             btn.classList.toggle('on', mine.has(k));
-            if (limEl) limEl.textContent = en ? `${mine.size}/3 picked` : `${mine.size}/3 선택`;
+            if (limEl) limEl.textContent = en ? `Real diners · ${mine.size}/3` : `먹어 본 사람 · ${mine.size}/3`;
             const st = await bumpStat(p.id, k, delta);
             if (st && st.tags) {
               jbox.querySelectorAll('[data-jcnt]').forEach(c => {
