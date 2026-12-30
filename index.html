@@ -214,7 +214,7 @@
         ['c3','이 집은 지켜져야','Must keep']
       ]},
       { labelKo: '4 · 섬세한 아쉬움 (균형)', labelEn: '4 · Subtle Notes', soft: true, items: [
-        ['r1','국물 온도·간 아쉬움','Salt / temp'],
+        ['r1','국물 온도가 아쉬움','Broth temp off'],
         ['r2','반찬·곁들임 아쉬움','Side dishes'],
         ['r3','여운이 남지 않음','Low echo']
       ]}
@@ -377,7 +377,7 @@
         <div class="juice-box" id="juiceBox">
           <div class="juice-head">
             <span class="juice-title">${en ? 'Memory of the Meal' : '밥값의 기억'}</span>
-            <span class="juice-limit" id="juiceLimit">${en ? `From those who went · ${getMyTags(p.id).size}/3` : `먼저 다녀온 이 · ${getMyTags(p.id).size}/3`}</span>
+            <span class="juice-limit" id="juiceLimit">${en ? `From those who went · ${getMyTags(p.id).size}/4` : `먼저 다녀온 이 · ${getMyTags(p.id).size}/4`}</span>
           </div>
           ${JUICE_GROUPS.map(g => `<div class="juice-group">
             <div class="juice-glabel">${en ? g.labelEn : g.labelKo}</div>
@@ -412,33 +412,46 @@
       
       const jbox = document.getElementById('juiceBox');
       if (jbox) {
+        const rowOf = k => k.charAt(0);
+        const syncJuiceUI = (mine) => {
+          jbox.querySelectorAll('[data-jkey]').forEach(b => b.classList.toggle('on', mine.has(b.getAttribute('data-jkey'))));
+          const limEl = document.getElementById('juiceLimit');
+          if (limEl) limEl.textContent = en ? `From those who went · ${mine.size}/4` : `먼저 다녀온 이 · ${mine.size}/4`;
+        };
+        const syncCounts = (st) => {
+          if (st && st.tags) {
+            jbox.querySelectorAll('[data-jcnt]').forEach(c => { c.textContent = (st.tags[c.getAttribute('data-jcnt')] || 0); });
+          }
+        };
         jbox.querySelectorAll('[data-jkey]').forEach(btn => {
           btn.addEventListener('click', async () => {
             const k = btn.getAttribute('data-jkey');
             const msgEl = document.getElementById('juiceMsg');
-            const limEl = document.getElementById('juiceLimit');
             const mine = getMyTags(p.id);
-            let delta = 1;
+            const r = rowOf(k);
             if (mine.has(k)) {
-              mine.delete(k); delta = -1;
+              mine.delete(k);
+              saveMyTags(p.id, mine);
+              syncJuiceUI(mine);
               if (msgEl) msgEl.textContent = '';
-            } else {
-              if (mine.size >= 3) {
-                if (msgEl) msgEl.textContent = en ? 'You can pick up to 3 notes.' : '최대 3개까지 고를 수 있어요! 하나를 취소하고 눌러 주세요.';
-                return;
-              }
-              mine.add(k); delta = 1;
-              if (msgEl) msgEl.textContent = '';
+              syncCounts(await bumpStat(p.id, k, -1));
+              return;
             }
-            saveMyTags(p.id, mine);
-            btn.classList.toggle('on', mine.has(k));
-            if (limEl) limEl.textContent = en ? `From those who went · ${mine.size}/3` : `먼저 다녀온 이 · ${mine.size}/3`;
-            const st = await bumpStat(p.id, k, delta);
-            if (st && st.tags) {
-              jbox.querySelectorAll('[data-jcnt]').forEach(c => {
-                const tk = c.getAttribute('data-jcnt');
-                c.textContent = (st.tags[tk] || 0);
-              });
+            const prevSame = [...mine].find(x => rowOf(x) === r);
+            if (prevSame) {
+              mine.delete(prevSame);
+              mine.add(k);
+              saveMyTags(p.id, mine);
+              syncJuiceUI(mine);
+              if (msgEl) msgEl.textContent = en ? 'Updated this row.' : '이 줄의 선택을 바꿨어요.';
+              await bumpStat(p.id, prevSame, -1);
+              syncCounts(await bumpStat(p.id, k, 1));
+            } else {
+              mine.add(k);
+              saveMyTags(p.id, mine);
+              syncJuiceUI(mine);
+              if (msgEl) msgEl.textContent = '';
+              syncCounts(await bumpStat(p.id, k, 1));
             }
           });
         });
