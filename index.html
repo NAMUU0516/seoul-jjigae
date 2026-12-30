@@ -147,6 +147,36 @@
 .juice-btn.soft.on .jc { color: #ffd9c7; }
 .juice-msg { font-size: 11px; color: #8f3a2e; text-align: center; margin-top: 6px; min-height: 15px; }
 
+
+/* === 접이식 한 줄 남기기 서랍 === */
+.notes-wrap { margin: 8px 0 12px; }
+.notes-toggle {
+  width: 100%; appearance: none; background: transparent; border: 1.2px dashed #cfc2ab;
+  color: #5c5347; border-radius: 10px; padding: 9px 12px; font-size: 12px; font-weight: 700;
+  cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center;
+}
+.notes-panel { margin-top: 8px; padding: 11px; border: 1.2px solid #dfd4bf; border-radius: 10px; background: #fffdf8; }
+.notes-panel[hidden] { display: none; }
+.notes-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.note-item {
+  font-size: 12px; color: var(--ink); background: #f8f2e6; border-radius: 8px; padding: 7px 9px;
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; line-height: 1.4;
+}
+.note-rep {
+  appearance: none; background: none; border: none; color: #9a8d7a; font-size: 10px;
+  font-weight: 700; cursor: pointer; flex: none; padding: 2px 4px;
+}
+.notes-form { display: flex; gap: 6px; }
+.notes-input {
+  flex: 1; min-width: 0; border: 1.2px solid #d6cbb8; border-radius: 8px; padding: 8px 10px;
+  font-size: 12px; background: #fff; color: var(--ink);
+}
+.notes-send {
+  flex: none; appearance: none; background: #1c1914; color: #f6f1e7; border: none;
+  border-radius: 8px; padding: 0 12px; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.notes-hint { font-size: 10px; color: #8c8172; margin-top: 5px; }
+
 </style>
 </head>
 <body>
@@ -251,6 +281,37 @@
       } catch(_) {}
       return null;
     }
+    
+    async function loadNotes(shopId) {
+      try {
+        const res = await fetch(`${SB_URL}/rest/v1/shop_notes?app=eq.${encodeURIComponent(SB_APP)}&shop_id=eq.${encodeURIComponent(String(shopId))}&order=created_at.desc&limit=15&select=id,body,created_at`, {
+          headers: { apikey: SB_KEY }
+        });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch(_) { return null; }
+    }
+    async function submitNote(shopId, body) {
+      try {
+        const res = await fetch(`${SB_URL}/rest/v1/rpc/add_note`, {
+          method: 'POST',
+          headers: { apikey: SB_KEY, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ p_app: SB_APP, p_shop_id: String(shopId), p_body: body })
+        });
+        if (!res.ok) return { err: await res.text() };
+        return { row: await res.json() };
+      } catch(e) { return { err: String(e) }; }
+    }
+    async function flagNote(noteId) {
+      try {
+        await fetch(`${SB_URL}/rest/v1/rpc/report_note`, {
+          method: 'POST',
+          headers: { apikey: SB_KEY, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ p_id: noteId })
+        });
+      } catch(_) {}
+    }
+
     loadAllStats();
 
     let LANG = 'ko';
@@ -390,6 +451,20 @@
           </div>`).join('')}
           <div class="juice-msg" id="juiceMsg"></div>
         </div>
+        <div class="notes-wrap" id="notesWrap">
+          <button type="button" class="notes-toggle" id="notesToggle">
+            <span>${en ? '▸ Leave a quick note (60 chars)' : '▸ 먼저 다녀온 한 줄 남기기 (60자)'}</span>
+            <span id="notesArrow">열기</span>
+          </button>
+          <div class="notes-panel" id="notesPanel" hidden>
+            <div class="notes-list" id="notesList"></div>
+            <div class="notes-form">
+              <input type="text" maxlength="60" class="notes-input" id="notesInput" placeholder="${en ? 'e.g. Kimchi refill is self-serve' : '예: 아침 7시면 육수 끝남, 김치 셀프'}" />
+              <button type="button" class="notes-send" id="notesSend">${en ? 'Post' : '남기기'}</button>
+            </div>
+            <div class="notes-hint" id="notesHint">${en ? 'No login · links/phone blocked · auto-hidden at 3 reports' : '로그인 없음 · 링크/전화번호 차단 · 신고 3회 시 자동 숨김'}</div>
+          </div>
+        </div>
         <div class="verify-row">
           <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">${en?"Kakao Map":"카카오맵"}</a>
           <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">${en?"Naver":"네이버"}</a>
@@ -456,6 +531,57 @@
             for (const rk of toRemove) { await bumpStat(p.id, rk, -1); }
             syncCounts(await bumpStat(p.id, k, 1));
           });
+        });
+      }
+
+      
+      const nt = document.getElementById('notesToggle');
+      const np = document.getElementById('notesPanel');
+      const nl = document.getElementById('notesList');
+      const ni = document.getElementById('notesInput');
+      const ns = document.getElementById('notesSend');
+      const nh = document.getElementById('notesHint');
+      const na = document.getElementById('notesArrow');
+      if (nt && np) {
+        let loadedNotes = false;
+        const escNote = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+        const renderNoteItems = (rows) => {
+          if (!rows) { nl.innerHTML = `<div style="font-size:11px;color:#8c8172;">${en ? 'Notes opening soon.' : '한 줄 창고 연결 준비 중이에요.'}</div>`; return; }
+          if (!rows.length) { nl.innerHTML = `<div style="font-size:11px;color:#8c8172;">${en ? 'Be the first to leave a note!' : '아직 남겨진 한 줄이 없어요. 첫 팁을 남겨 보세요!'}</div>`; return; }
+          nl.innerHTML = rows.map(r => `<div class="note-item"><span>${escNote(r.body)}</span><button type="button" class="note-rep" data-nid="${r.id}">${en ? 'Report' : '신고'}</button></div>`).join('');
+          nl.querySelectorAll('[data-nid]').forEach(rb => {
+            rb.addEventListener('click', async () => {
+              const nid = Number(rb.getAttribute('data-nid'));
+              rb.disabled = true; rb.textContent = en ? 'Flagged' : '신고됨';
+              await flagNote(nid);
+            });
+          });
+        };
+        nt.addEventListener('click', async () => {
+          const open = np.hasAttribute('hidden');
+          if (open) {
+            np.removeAttribute('hidden');
+            if (na) na.textContent = en ? 'Close' : '닫기';
+            if (!loadedNotes) { loadedNotes = true; nl.innerHTML = `<div style="font-size:11px;color:#8c8172;">${en ? 'Loading...' : '불러오는 중...'}</div>`; renderNoteItems(await loadNotes(p.id)); }
+          } else {
+            np.setAttribute('hidden', '');
+            if (na) na.textContent = en ? 'Open' : '열기';
+          }
+        });
+        ns.addEventListener('click', async () => {
+          const txt = (ni.value || '').trim();
+          if (txt.length < 2) { nh.textContent = en ? 'Write at least 2 characters.' : '두 글자 이상 적어 주세요.'; return; }
+          if (/(http|www\.|\.com|\.kr|010[- ]?\d{4})/i.test(txt)) { nh.textContent = en ? 'Links and phone numbers are blocked.' : '링크와 전화번호는 올릴 수 없어요.'; return; }
+          ns.disabled = true;
+          const out = await submitNote(p.id, txt);
+          ns.disabled = false;
+          if (out.row) {
+            ni.value = '';
+            nh.textContent = en ? 'Posted!' : '남겼어요! 감사합니다.';
+            renderNoteItems(await loadNotes(p.id));
+          } else {
+            nh.textContent = en ? 'Notes opening soon.' : '지금은 저장 창고 준비 중이에요.';
+          }
         });
       }
 
