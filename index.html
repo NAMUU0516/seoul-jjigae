@@ -109,6 +109,18 @@
   margin: -2px 0 10px; line-height: 1.35;
 }
 
+
+.search-toggle {
+  appearance: none; background: #fffdf8; border: 1.5px solid var(--line);
+  color: var(--ink); border-radius: 999px; width: 32px; height: 28px;
+  font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.search-toggle.active { background: var(--ink); color: #f6f1e7; border-color: var(--ink); }
+.search-drawer { display: none; margin: 6px 0 8px; }
+.search-drawer.open { display: block; }
+.search-drawer .search-box { width: 100%; }
+
 </style>
 </head>
 <body>
@@ -122,8 +134,8 @@
         </div>
       </div>
       <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="search-drawer" id="searchDrawer"><input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" /></div>
       <div class="controls">
-        <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" />
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
         <button class="chip-btn saved-chip" id="savedFilterBtn" type="button">📌 찜 0</button>
         <button class="chip-btn visited-chip" id="visitedFilterBtn" type="button">👣 다녀옴 0</button>
@@ -214,7 +226,19 @@
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
       document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? '25 Districts' : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
-      syncMarkChips();
+      
+    const searchToggleBtn = document.getElementById('searchToggleBtn');
+    const searchDrawer = document.getElementById('searchDrawer');
+    if (searchToggleBtn && searchDrawer) {
+      searchToggleBtn.addEventListener('click', () => {
+        const open = searchDrawer.classList.toggle('open');
+        searchToggleBtn.classList.toggle('active', open);
+        if (open) { const si = document.getElementById('searchInput'); if (si) setTimeout(() => si.focus(), 30); }
+        else { const si = document.getElementById('searchInput'); if (si && si.value) { si.value = ''; render(); } }
+      });
+    }
+
+    syncMarkChips();
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
         let b = p.badge, bc = p.badgeKind;
