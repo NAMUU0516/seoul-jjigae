@@ -180,24 +180,24 @@
 
 /* === 품위 있는 1.1초 한지 오프닝 표지 === */
 .splash-cover {
-  position: fixed; inset: 0; z-index: 9999;
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100%; height: 100dvh; z-index: 9999; margin: 0; padding: 24px; box-sizing: border-box;
   background: #f6f1e7;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
-  opacity: 1; transition: opacity 0.65s ease, visibility 0.65s ease;
+  opacity: 1; transition: opacity 0.85s ease, visibility 0.85s ease;
   cursor: pointer;
 }
 .splash-cover.hide { opacity: 0; visibility: hidden; pointer-events: none; }
 .splash-icon {
-  width: 88px; height: 88px; border-radius: 22px;
+  width: 104px; height: 104px; border-radius: 26px;
   box-shadow: 0 10px 28px rgba(28,25,20,0.10);
   opacity: 0; transform: translateY(10px) scale(0.96);
-  animation: splashRise 0.55s ease forwards;
+  animation: splashRise 0.7s ease forwards;
 }
 .splash-sub {
   font-size: 13px; font-weight: 600; color: #5c5347; letter-spacing: -0.01em;
   text-align: center; line-height: 1.5; word-break: keep-all;
   opacity: 0; transform: translateY(8px);
-  animation: splashRise 0.55s ease 0.16s forwards;
+  animation: splashRise 0.7s ease 0.24s forwards;
 }
 @keyframes splashRise { to { opacity: 1; transform: translateY(0) scale(1); } }
 .sub { word-break: keep-all; }
@@ -206,7 +206,7 @@
 </head>
 <body>
   <div class="splash-cover" id="splashCover" aria-hidden="true">
-    <img class="splash-icon" src="icon-192.png" alt="찌개값.">
+    <img class="splash-icon" src="icon-512.png" alt="찌개값.">
     <div class="splash-sub">서울 25개 구 · 고양·일산 237곳<br>먼저 다녀온 이의 정직한 한 끼</div>
   </div>
   <script>
@@ -215,7 +215,7 @@
       if (!sc) return;
       const done = () => sc.classList.add('hide');
       sc.addEventListener('click', done);
-      setTimeout(done, 1150);
+      setTimeout(done, 2400);
     })();
   </script>
   <main class="app">
