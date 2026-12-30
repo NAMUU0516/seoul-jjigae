@@ -202,12 +202,17 @@
 @keyframes splashRise { to { opacity: 1; transform: translateY(0) scale(1); } }
 .sub { word-break: keep-all; }
 
-</style>
+
+    .city-row { display:flex; gap:14px; margin:10px 0 12px; padding-bottom:2px; border-bottom:1px solid #d9d0c1; overflow-x:auto; scrollbar-width:none; }
+    .city-row::-webkit-scrollbar { display:none; }
+    .city-btn { appearance:none; border:none; border-bottom:2px solid transparent; background:transparent; color:var(--muted); border-radius:0; padding:4px 0 7px; font-size:13px; font-weight:800; cursor:pointer; white-space:nowrap; flex-shrink:0; margin-bottom:-3px; }
+    .city-btn.active { background:transparent; color:var(--ink); border-bottom-color:var(--ink); }
+  </style>
 </head>
 <body>
   <div class="splash-cover" id="splashCover" aria-hidden="true">
     <img class="splash-icon" src="icon-512.png" alt="찌개값.">
-    <div class="splash-sub">서울 25개 구 · 고양·일산 237곳<br>먼저 다녀온 이의 정직한 한 끼</div>
+    <div class="splash-sub">전국 8개 도시 317곳<br>먼저 다녀온 이의 정직한 한 끼</div>
   </div>
   <script>
     (function(){
@@ -229,6 +234,7 @@
         </div>
       </div>
       <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="city-row" id="cityNav" aria-label="도시 선택"></div>
       <div class="search-drawer" id="searchDrawer"><input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" /></div>
       <div class="controls">
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
@@ -385,8 +391,24 @@
 
     const isOfficial = s => /미쉐린|백반기행|착한가격|백년가게|미래유산|모범음식점/.test((s.badge||'') + ' ' + (s.verdict||'') + ' ' + (s.sources||[]).map(x=>x.label).join(' '));
 
+        let activeCity = '서울';
+    const CITY_ORDER = ['서울','부산','대구','대전','광주','인천','전주','고양·일산'];
+    const CITY_EN = {'서울':'Seoul','부산':'Busan','대구':'Daegu','대전':'Daejeon','광주':'Gwangju','인천':'Incheon','전주':'Jeonju','고양·일산':'Goyang'};
+    function cityLabel(c){ return LANG==='en' ? (CITY_EN[c]||c) : c; }
+    function buildCityNav() {
+      const present = new Set(ALL_SHOPS.map(s => s.city || '서울'));
+      const cities = [...CITY_ORDER.filter(c => present.has(c)), ...[...present].filter(c => !CITY_ORDER.includes(c))];
+      const cn = document.getElementById('cityNav');
+      if (!cn) return;
+      cn.innerHTML = cities.map(c => `<button class="city-btn ${activeCity===c?'active':''}" data-city="${c}" type="button">${cityLabel(c)} ${ALL_SHOPS.filter(x=>(x.city||'서울')===c).length}</button>`).join('');
+      cn.querySelectorAll('.city-btn').forEach(b => b.addEventListener('click', () => {
+        activeCity = b.dataset.city; activeGu = 'all';
+        buildCityNav(); buildGuNav(); render();
+      }));
+    }
     function buildGuNav() {
-      const gus = [...new Set(ALL_SHOPS.map(s => s.gu))];
+      const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
+      const gus = [...new Set(cityShops.map(s => s.gu))];
       const nav = document.getElementById('guNav');
       nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?gus.length+' districts':gus.length+'개 구'} · ${ALL_SHOPS.length}</button>` +
         gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
@@ -402,6 +424,7 @@
       const day = DAYS[dayIdx];
       const en = LANG === 'en'; syncLangUI(); document.getElementById('dayBtn').textContent = en ? day.en : day.label;
       let list = ALL_SHOPS.filter(s => {
+        if ((s.city || '서울') !== activeCity) return false;
         if (activeGu !== 'all' && s.gu !== activeGu) return false;
         if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
         if (onlyOfficial && !isOfficial(s)) return false;
@@ -414,7 +437,7 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? '25 Districts' : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
+      const _cLen = ALL_SHOPS.filter(s=>(s.city||'서울')===activeCity).length; document.getElementById('countPill').textContent = LANG==='en' ? `Korea ${ALL_SHOPS.length} · ${cityLabel(activeCity)} ${_cLen}` : `전국 ${ALL_SHOPS.length} · ${activeCity} ${_cLen}곳`;
       
     const searchToggleBtn = document.getElementById('searchToggleBtn');
     const searchDrawer = document.getElementById('searchDrawer');
@@ -642,11 +665,11 @@
     document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); });
     document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; if (onlySaved) onlyVisited = false; render(); });
     document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; if (onlyVisited) onlySaved = false; render(); });
-    document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('jjigae_lang',LANG);}catch(_){} buildGuNav(); render(); });
+    document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('jjigae_lang',LANG);}catch(_){} buildCityNav(); buildGuNav(); render(); });
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
 
-    fetch('data.json?v=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(d => { ALL_SHOPS = d; buildGuNav(); render(); });
+    fetch('data.json?v=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(d => { ALL_SHOPS = d; buildCityNav(); buildGuNav(); render(); });
   </script>
 </body>
 </html>

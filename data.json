@@ -24,7 +24,8 @@
     "enRating": "Google 4.2/5 (31 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Army Stew (Budae Jjigae) in Gangnam — around ₩11,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_1",
@@ -53,7 +54,8 @@
     "enRating": "Google 4.3/5 (83 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_2",
@@ -80,7 +82,8 @@
     "enRating": "Google 5/5 (5 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_3",
@@ -109,7 +112,8 @@
     "enRating": "Google 4/5 (212 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Gangdong — around ₩11,000 (Centennial Store (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_4",
@@ -136,7 +140,8 @@
     "enRating": "Google 4.2/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangdong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_5",
@@ -163,7 +168,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cheonggukjang Stew in Gangdong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_6",
@@ -190,7 +196,8 @@
     "enRating": "Google 4/5 (174 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Gangbuk — around ₩10,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_7",
@@ -217,7 +224,8 @@
     "enRating": "Google 4.3/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Gangbuk — around ₩10,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_8",
@@ -244,7 +252,8 @@
     "enRating": "Google 4/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Gangseo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_9",
@@ -273,7 +282,8 @@
     "enRating": "Google 4.3/5 (4 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangseo — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_10",
@@ -300,7 +310,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_11",
@@ -327,7 +338,8 @@
     "enRating": "Google 4.3/5 (127 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_12",
@@ -354,7 +366,8 @@
     "enRating": "Google 4.3/5 (34 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gwangjin — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_13",
@@ -381,7 +394,8 @@
     "enRating": "Google 4.6/5 (5 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_14",
@@ -408,7 +422,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cheonggukjang Stew in Guro — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_15",
@@ -435,7 +450,8 @@
     "enRating": "Google 4.5/5 (53 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Kimchi Stew in Guro — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_16",
@@ -462,7 +478,8 @@
     "enRating": "Google 4.1/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Geumcheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_17",
@@ -489,7 +506,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Geumcheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_19",
@@ -516,7 +534,8 @@
     "enRating": "Google 3/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Nowon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_20",
@@ -543,7 +562,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dobong — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_21",
@@ -570,7 +590,8 @@
     "enRating": "Google 4.8/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Army Stew (Budae Jjigae) in Dobong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_22",
@@ -597,7 +618,8 @@
     "enRating": "Google 4.5/5 (29 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongdaemun — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_24",
@@ -624,7 +646,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongjak — around ₩8,000 (Centennial Store (gov), Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Good Price Certified (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_25",
@@ -651,7 +674,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongjak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_26",
@@ -678,7 +702,8 @@
     "enRating": "Google 5/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Dongjak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_27",
@@ -705,7 +730,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Mapo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_29",
@@ -734,7 +760,8 @@
     "enRating": "Google 4.6/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seodaemun — around ₩3,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_30",
@@ -764,7 +791,8 @@
     "enRating": "Google 4.6/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seodaemun — around ₩4,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_31",
@@ -791,7 +819,8 @@
     "enRating": "Google 5/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_32",
@@ -818,7 +847,8 @@
     "enRating": "Google 3.9/5 (109 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_33",
@@ -845,7 +875,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Seongdong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_35",
@@ -874,7 +905,8 @@
     "enRating": "Google 4.7/5 (203 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seongbuk — around ₩3,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_36",
@@ -901,7 +933,8 @@
     "enRating": "Google 4/5 (11 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Seongbuk — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_37",
@@ -930,7 +963,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Songpa — around ₩3,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_38",
@@ -957,7 +991,8 @@
     "enRating": "Google 4.4/5 (29 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Songpa — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_39",
@@ -984,7 +1019,8 @@
     "enRating": "Google 4.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Yangcheon — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_40",
@@ -1014,7 +1050,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Yangcheon — around ₩9,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_41",
@@ -1041,7 +1078,8 @@
     "enRating": "Google 3.8/5 (49 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Yeongdeungpo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_42",
@@ -1068,7 +1106,8 @@
     "enRating": "Google 4.1/5 (35 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Yeongdeungpo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_43",
@@ -1097,7 +1136,8 @@
     "enRating": "Google 4.3/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Yongsan — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_44",
@@ -1124,7 +1164,8 @@
     "enRating": "Google 4.6/5 (42 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Yongsan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_45",
@@ -1151,7 +1192,8 @@
     "enRating": "Google 4.2/5 (792 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Eunpyeong — around ₩12,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_46",
@@ -1178,7 +1220,8 @@
     "enRating": "Google 5/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Eunpyeong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_47",
@@ -1207,7 +1250,8 @@
     "enRating": "Google 4/5 (18 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Eunpyeong — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_48",
@@ -1234,7 +1278,8 @@
     "enRating": "Google 4.5/5 (26 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jongno — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_49",
@@ -1261,7 +1306,8 @@
     "enRating": "Google 4.6/5 (26 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Jongno — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_50",
@@ -1290,7 +1336,8 @@
     "enRating": "Google 4.2/5 (3581 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Jung — around ₩12,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_52",
@@ -1317,7 +1364,8 @@
     "enRating": "Google 4.5/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jung — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_53",
@@ -1347,7 +1395,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩3,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jj_54",
@@ -1376,7 +1425,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_0",
@@ -1403,7 +1453,8 @@
     "enRating": "Google 4.4/5 (144 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_1",
@@ -1433,7 +1484,8 @@
     "enRating": "Google 5/5 (69 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩10,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_2",
@@ -1460,7 +1512,8 @@
     "enRating": "Google 4.4/5 (25 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_4",
@@ -1487,7 +1540,8 @@
     "enRating": "Google 4.1/5 (146 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_5",
@@ -1514,7 +1568,8 @@
     "enRating": "Google 3.7/5 (14 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_6",
@@ -1541,7 +1596,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩8,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_7",
@@ -1568,7 +1624,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_8",
@@ -1597,7 +1654,8 @@
     "enRating": "Google 4.5/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_9",
@@ -1626,7 +1684,8 @@
     "enRating": "Google 4.5/5 (164 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_10",
@@ -1653,7 +1712,8 @@
     "enRating": "Google 4.1/5 (49 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_11",
@@ -1680,7 +1740,8 @@
     "enRating": "Google 3.9/5 (16 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_12",
@@ -1707,7 +1768,8 @@
     "enRating": "Google 4.7/5 (40 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_13",
@@ -1734,7 +1796,8 @@
     "enRating": "Google 4.2/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_14",
@@ -1764,7 +1827,8 @@
     "enRating": "Google 4.2/5 (134 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Gangnam — around ₩10,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_15",
@@ -1791,7 +1855,8 @@
     "enRating": "Google 4.5/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_16",
@@ -1818,7 +1883,8 @@
     "enRating": "Google 4.8/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_17",
@@ -1847,7 +1913,8 @@
     "enRating": "Google 4.1/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_18",
@@ -1874,7 +1941,8 @@
     "enRating": "Google 2.9/5 (41 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩9,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_19",
@@ -1901,7 +1969,8 @@
     "enRating": "Google 4/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Army Stew (Budae Jjigae) in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_20",
@@ -1930,7 +1999,8 @@
     "enRating": "Google 3.7/5 (195 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Gangnam — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_21",
@@ -1957,7 +2027,8 @@
     "enRating": "Google 4.6/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_22",
@@ -1984,7 +2055,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Gangdong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_23",
@@ -2011,7 +2083,8 @@
     "enRating": "Google 3.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gangseo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_24",
@@ -2038,7 +2111,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Gangseo — around ₩8,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_25",
@@ -2065,7 +2139,8 @@
     "enRating": "Google 4.2/5 (42 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangseo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_26",
@@ -2092,7 +2167,8 @@
     "enRating": "Google 3.9/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gangseo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_27",
@@ -2119,7 +2195,8 @@
     "enRating": "Google 4.6/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Gangseo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_28",
@@ -2146,7 +2223,8 @@
     "enRating": "Google 4.8/5 (13 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Gangseo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_29",
@@ -2175,7 +2253,8 @@
     "enRating": "Google 4.1/5 (243 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_30",
@@ -2202,7 +2281,8 @@
     "enRating": "Google 4.2/5 (20 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Soft Tofu Stew in Gwanak — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_31",
@@ -2229,7 +2309,8 @@
     "enRating": "Google 4.7/5 (30 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_32",
@@ -2256,7 +2337,8 @@
     "enRating": "Google 4.9/5 (7 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Army Stew (Budae Jjigae) in Gwanak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_33",
@@ -2283,7 +2365,8 @@
     "enRating": "Google 4.1/5 (58 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_34",
@@ -2310,7 +2393,8 @@
     "enRating": "Google 3.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_35",
@@ -2339,7 +2423,8 @@
     "enRating": "Google 4.3/5 (56 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩6,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_36",
@@ -2366,7 +2451,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_37",
@@ -2393,7 +2479,8 @@
     "enRating": "Google 3.3/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_38",
@@ -2420,7 +2507,8 @@
     "enRating": "Google 4.3/5 (664 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Kimchi Stew in Gwanak — around ₩7,900 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_39",
@@ -2447,7 +2535,8 @@
     "enRating": "Google 4.1/5 (22 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Kimchi Stew in Gwanak — around ₩7,900 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_40",
@@ -2474,7 +2563,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_41",
@@ -2501,7 +2591,8 @@
     "enRating": "Google 4.2/5 (724 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_42",
@@ -2528,7 +2619,8 @@
     "enRating": "Google 4/5 (27 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_43",
@@ -2557,7 +2649,8 @@
     "enRating": "Google 4/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Gwanak — around ₩8,500 (Good Price Certified (gov)). Closed: Wed. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_44",
@@ -2584,7 +2677,8 @@
     "enRating": "Google 4.3/5 (315 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Kimchi Stew in Gwanak — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_45",
@@ -2611,7 +2705,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_46",
@@ -2638,7 +2733,8 @@
     "enRating": "Google 3.2/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_47",
@@ -2665,7 +2761,8 @@
     "enRating": "Google 4.3/5 (83 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_48",
@@ -2692,7 +2789,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_49",
@@ -2719,7 +2817,8 @@
     "enRating": "Google 4.3/5 (38 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_50",
@@ -2746,7 +2845,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Pollock Stew in Guro — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_51",
@@ -2773,7 +2873,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_52",
@@ -2800,7 +2901,8 @@
     "enRating": "Google 3.9/5 (24 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_53",
@@ -2827,7 +2929,8 @@
     "enRating": "Google 2.6/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_54",
@@ -2856,7 +2959,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_55",
@@ -2883,7 +2987,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_56",
@@ -2910,7 +3015,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_57",
@@ -2939,7 +3045,8 @@
     "enRating": "Google 3.9/5 (899 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_58",
@@ -2968,7 +3075,8 @@
     "enRating": "Google 4.6/5 (23 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Guro — around ₩9,000 (Good Price Certified (gov)). Closed: Wed. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_59",
@@ -2997,7 +3105,8 @@
     "enRating": "Google 4.3/5 (1066 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩9,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_60",
@@ -3024,7 +3133,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_61",
@@ -3053,7 +3163,8 @@
     "enRating": "Google 3.9/5 (8 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_62",
@@ -3080,7 +3191,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_63",
@@ -3107,7 +3219,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_64",
@@ -3137,7 +3250,8 @@
     "enRating": "Google 4.2/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_65",
@@ -3164,7 +3278,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Guro — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_66",
@@ -3191,7 +3306,8 @@
     "enRating": "Google 4.3/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_67",
@@ -3218,7 +3334,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_68",
@@ -3245,7 +3362,8 @@
     "enRating": "Google 4/5 (5 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_69",
@@ -3272,7 +3390,8 @@
     "enRating": "Google 4.9/5 (8 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_70",
@@ -3301,7 +3420,8 @@
     "enRating": "Google 4.3/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Guro — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_71",
@@ -3328,7 +3448,8 @@
     "enRating": "Google 4.5/5 (17 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_72",
@@ -3355,7 +3476,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Geumcheon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_73",
@@ -3382,7 +3504,8 @@
     "enRating": "Google 4.2/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_74",
@@ -3409,7 +3532,8 @@
     "enRating": "Google 4.5/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_76",
@@ -3436,7 +3560,8 @@
     "enRating": "Google 4.4/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_77",
@@ -3465,7 +3590,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_78",
@@ -3492,7 +3618,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_79",
@@ -3519,7 +3646,8 @@
     "enRating": "Google 4.8/5 (5 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Nowon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_80",
@@ -3546,7 +3674,8 @@
     "enRating": "Google 4.9/5 (1461 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Nowon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_81",
@@ -3573,7 +3702,8 @@
     "enRating": "Google 4.4/5 (16 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dobong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_82",
@@ -3600,7 +3730,8 @@
     "enRating": "Google 3.4/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dobong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_83",
@@ -3627,7 +3758,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Dobong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_84",
@@ -3654,7 +3786,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dobong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_85",
@@ -3681,7 +3814,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Dobong — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_86",
@@ -3708,7 +3842,8 @@
     "enRating": "Google 4/5 (385 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_87",
@@ -3735,7 +3870,8 @@
     "enRating": "Google 4.4/5 (90 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongdaemun — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_88",
@@ -3765,7 +3901,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Closed: Mon, Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_89",
@@ -3792,7 +3929,8 @@
     "enRating": "Google 4.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cheonggukjang Stew in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_91",
@@ -3821,7 +3959,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_92",
@@ -3848,7 +3987,8 @@
     "enRating": "Google 2/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_93",
@@ -3875,7 +4015,8 @@
     "enRating": "Google 4.5/5 (94 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_94",
@@ -3902,7 +4043,8 @@
     "enRating": "Google 4.5/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_97",
@@ -3929,7 +4071,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Dongdaemun — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_98",
@@ -3956,7 +4099,8 @@
     "enRating": "Google 4.1/5 (92 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_99",
@@ -3983,7 +4127,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_100",
@@ -4010,7 +4155,8 @@
     "enRating": "Google 4.2/5 (52 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_101",
@@ -4037,7 +4183,8 @@
     "enRating": "Google 4/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Dongjak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_102",
@@ -4064,7 +4211,8 @@
     "enRating": "Google 4.2/5 (329 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pollock Stew in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_103",
@@ -4091,7 +4239,8 @@
     "enRating": "Google 4/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_104",
@@ -4118,7 +4267,8 @@
     "enRating": "Google 4.1/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Dongjak — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_105",
@@ -4145,7 +4295,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_106",
@@ -4174,7 +4325,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Dongjak — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_107",
@@ -4201,7 +4353,8 @@
     "enRating": "Google 4.2/5 (126 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongjak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_108",
@@ -4230,7 +4383,8 @@
     "enRating": "Google 3.7/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Dongjak — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_110",
@@ -4257,7 +4411,8 @@
     "enRating": "Google 4.5/5 (27 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_111",
@@ -4284,7 +4439,8 @@
     "enRating": "Google 2.9/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Dongjak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_112",
@@ -4311,7 +4467,8 @@
     "enRating": "Google 5/5 (405 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Mapo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_113",
@@ -4338,7 +4495,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Mapo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_114",
@@ -4365,7 +4523,8 @@
     "enRating": "Google 4.2/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Mapo — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_115",
@@ -4392,7 +4551,8 @@
     "enRating": "Google 4.3/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Mapo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_116",
@@ -4419,7 +4579,8 @@
     "enRating": "Google 4/5 (67 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pollock Stew in Mapo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_117",
@@ -4446,7 +4607,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Seodaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_118",
@@ -4473,7 +4635,8 @@
     "enRating": "Google 3.8/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Seodaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_119",
@@ -4500,7 +4663,8 @@
     "enRating": "Google 4.2/5 (143 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Seodaemun — around ₩9,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_120",
@@ -4527,7 +4691,8 @@
     "enRating": "Google 4.5/5 (143 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Seodaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_121",
@@ -4554,7 +4719,8 @@
     "enRating": "Google 4.4/5 (5 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soft Tofu Stew in Seodaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_122",
@@ -4581,7 +4747,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Seodaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_123",
@@ -4608,7 +4775,8 @@
     "enRating": "Google 4.6/5 (18 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seodaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_124",
@@ -4637,7 +4805,8 @@
     "enRating": "Google 4/5 (25 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Seocho — around ₩10,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_125",
@@ -4664,7 +4833,8 @@
     "enRating": "Google 4.1/5 (37 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_126",
@@ -4691,7 +4861,8 @@
     "enRating": "Google 4.3/5 (19 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Army Stew (Budae Jjigae) in Seocho — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_127",
@@ -4718,7 +4889,8 @@
     "enRating": "Google 4.3/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_129",
@@ -4745,7 +4917,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Seongdong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_130",
@@ -4772,7 +4945,8 @@
     "enRating": "Google 4/5 (26 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Seongbuk — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_132",
@@ -4799,7 +4973,8 @@
     "enRating": "Google 4.3/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Seongbuk — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_133",
@@ -4826,7 +5001,8 @@
     "enRating": "Google 4.1/5 (138 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Seongbuk — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_134",
@@ -4853,7 +5029,8 @@
     "enRating": "Google 4.1/5 (88 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Songpa — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_135",
@@ -4880,7 +5057,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cheonggukjang Stew in Songpa — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_136",
@@ -4907,7 +5085,8 @@
     "enRating": "Google 4.5/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Songpa — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_137",
@@ -4936,7 +5115,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Songpa — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_138",
@@ -4963,7 +5143,8 @@
     "enRating": "Google 3/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Songpa — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_139",
@@ -4990,7 +5171,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_140",
@@ -5017,7 +5199,8 @@
     "enRating": "Google 3.7/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_141",
@@ -5044,7 +5227,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_142",
@@ -5074,7 +5258,8 @@
     "enRating": "Google 3.8/5 (28 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩9,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_143",
@@ -5101,7 +5286,8 @@
     "enRating": "Google 4/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_144",
@@ -5130,7 +5316,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_145",
@@ -5157,7 +5344,8 @@
     "enRating": "Google 4.2/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_147",
@@ -5184,7 +5372,8 @@
     "enRating": "Google 4.4/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_148",
@@ -5211,7 +5400,8 @@
     "enRating": "Google 4.4/5 (37 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_149",
@@ -5238,7 +5428,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_150",
@@ -5265,7 +5456,8 @@
     "enRating": "Google 4.6/5 (7 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_151",
@@ -5294,7 +5486,8 @@
     "enRating": "Google 4.5/5 (92 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Army Stew (Budae Jjigae) in Yongsan — around ₩10,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_152",
@@ -5323,7 +5516,8 @@
     "enRating": "Google 4.2/5 (221 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yongsan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_153",
@@ -5350,7 +5544,8 @@
     "enRating": "Google 4.2/5 (147 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Yongsan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_154",
@@ -5379,7 +5574,8 @@
     "enRating": "Google 4.9/5 (16 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Eunpyeong — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_155",
@@ -5406,7 +5602,8 @@
     "enRating": "Google 4.7/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cheonggukjang Stew in Eunpyeong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_156",
@@ -5433,7 +5630,8 @@
     "enRating": "Google 4.2/5 (193 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Eunpyeong — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_157",
@@ -5460,7 +5658,8 @@
     "enRating": "Google 4.2/5 (167 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jongno — around ₩11,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_158",
@@ -5487,7 +5686,8 @@
     "enRating": "Google 4.1/5 (96 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jongno — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_159",
@@ -5514,7 +5714,8 @@
     "enRating": "Google 4.3/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Jongno — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_160",
@@ -5543,7 +5744,8 @@
     "enRating": "Google 4.4/5 (301 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jongno — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_161",
@@ -5572,7 +5774,8 @@
     "enRating": "Google 4.3/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jongno — around ₩7,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_162",
@@ -5599,7 +5802,8 @@
     "enRating": "Google 4.6/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soft Tofu Stew in Jongno — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_163",
@@ -5628,7 +5832,8 @@
     "enRating": "Google 4.3/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jongno — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_164",
@@ -5655,7 +5860,8 @@
     "enRating": "Google 4.4/5 (38 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jongno — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_165",
@@ -5682,7 +5888,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Jongno — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_167",
@@ -5711,7 +5918,8 @@
     "enRating": "Google 4.4/5 (52 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jung — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_168",
@@ -5738,7 +5946,8 @@
     "enRating": "Google 4.2/5 (26 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jung — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_169",
@@ -5765,7 +5974,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jung — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_170",
@@ -5792,7 +6002,8 @@
     "enRating": "Google 4.1/5 (68 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jung — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_171",
@@ -5819,7 +6030,8 @@
     "enRating": "Google 3.8/5 (180 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soybean Paste Stew in Jung — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_172",
@@ -5846,7 +6058,8 @@
     "enRating": "Google 3.2/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_173",
@@ -5873,7 +6086,8 @@
     "enRating": "Google 3.2/5 (5 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Jungnang — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_174",
@@ -5900,7 +6114,8 @@
     "enRating": "Google 4.2/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_175",
@@ -5927,7 +6142,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Jungnang — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_176",
@@ -5954,7 +6170,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Kimchi Stew in Jungnang — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_177",
@@ -5981,7 +6198,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soybean Paste Stew in Jungnang — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "jjx_178",
@@ -6008,7 +6226,8 @@
     "enRating": "Google 4.3/5 (209 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Kimchi Stew in Jungnang — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gy_jj_0",
@@ -6040,7 +6259,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "월요일: 오전 10:30 ~ 오후 8:30 · 화요일: 오전 10:30 ~ 오후 8:30 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩9,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_1",
@@ -6072,7 +6292,8 @@
     "enRating": "Google 4/5",
     "enHours": "월요일: 휴무일 · 화요일: 오전 9:00 ~ 오후 5:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_2",
@@ -6104,7 +6325,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_3",
@@ -6136,7 +6358,8 @@
     "enRating": "Google 4.1/5",
     "enHours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_4",
@@ -6168,7 +6391,8 @@
     "enRating": "Google 3.7/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_5",
@@ -6200,7 +6424,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "월요일: 오전 10:00 ~ 오후 9:00 · 화요일: 오전 10:00 ~ 오후 9:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_jj_6",
@@ -6232,7 +6457,8 @@
     "enRating": "Google 3.5/5",
     "enHours": "월요일: 오전 10:00 ~ 오후 10:00 · 화요일: 오전 10:00 ~ 오후 10:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_0",
@@ -6264,7 +6490,8 @@
     "enRating": "Google 4.4/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_1",
@@ -6296,7 +6523,8 @@
     "enRating": "Google 4.1/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_2",
@@ -6328,7 +6556,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_3",
@@ -6360,7 +6589,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_4",
@@ -6392,7 +6622,8 @@
     "enRating": "Google 4/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_5",
@@ -6424,7 +6655,8 @@
     "enRating": "Google 4.7/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_6",
@@ -6456,7 +6688,8 @@
     "enRating": "Google 5/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_7",
@@ -6488,7 +6721,8 @@
     "enRating": "Google 4.7/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_8",
@@ -6520,7 +6754,8 @@
     "enRating": "Google 3.9/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_9",
@@ -6552,7 +6787,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_jj_10",
@@ -6584,6 +6820,2247 @@
     "enRating": "Google 3.9/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩10,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
+  },
+  {
+    "id": "jjr_광주_0",
+    "city": "광주",
+    "gu": "북구",
+    "name": "가람분식",
+    "sub": "김치찌개 · 광주광역시 두암동 572-2번지 1층 북구 광주광역시",
+    "price": 2500,
+    "priceText": "김치찌개 2,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 2,500원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 2,500원",
+    "tel": "+82 62-264-1341",
+    "mapUrl": "https://maps.google.com/?cid=10914424738642466382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩2,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_1",
+    "city": "광주",
+    "gu": "북구",
+    "name": "머꼬요",
+    "sub": "김치찌개 · 광주광역시 오치동 975-22번지 북구 광주광역시",
+    "price": 2500,
+    "priceText": "김치찌개 2,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 2,500원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 2,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=18275214669834282895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩2,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_2",
+    "city": "광주",
+    "gu": "북구",
+    "name": "천지연",
+    "sub": "김치찌개 · 광주광역시 북구 설죽로214번길 90",
+    "price": 3000,
+    "priceText": "김치찌개 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 3,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 3,000원",
+    "tel": "+82 62-522-9210",
+    "mapUrl": "https://maps.google.com/?cid=5092091352583345343&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_3",
+    "city": "광주",
+    "gu": "남구",
+    "name": "뚱스넥",
+    "sub": "찌개 · 광주광역시 남구 제중로 42-1",
+    "price": 5000,
+    "priceText": "찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 찌개 5,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "찌개 5,000원",
+    "tel": "+82 62-675-7724",
+    "mapUrl": "https://maps.google.com/?cid=10884934432409899964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Gwangju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_4",
+    "city": "광주",
+    "gu": "북구",
+    "name": "골목대장",
+    "sub": "된장찌개 · 광주광역시 북구 용봉동 161-9",
+    "price": 5000,
+    "priceText": "된장찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 5,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 7:30; 화요일: 오전 10:00 ~ 오후 7:30 …",
+    "menu": "된장찌개 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17602152007753255440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Gwangju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_5",
+    "city": "광주",
+    "gu": "북구",
+    "name": "수진식당",
+    "sub": "김치찌개 · 광주광역시 북구 용봉동 357-4",
+    "price": 5000,
+    "priceText": "김치찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 3:00; 화요일: 오전 10:00 ~ 오후 3:00 …",
+    "menu": "김치찌개 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=5052327627057508194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_6",
+    "city": "광주",
+    "gu": "북구",
+    "name": "옴팡골콩나물국밥",
+    "sub": "김치찌개 · 광주광역시 북구 용봉동 161-45",
+    "price": 5000,
+    "priceText": "김치찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:40 ~ 오후 10:00; 화요일: 오전 9:40 ~ 오후 10:00 …",
+    "menu": "김치찌개 5,000원",
+    "tel": "+82 62-262-9885",
+    "mapUrl": "https://maps.google.com/?cid=11064829079150121395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_7",
+    "city": "광주",
+    "gu": "북구",
+    "name": "다원",
+    "sub": "순두부찌개 · 광주광역시 북구 용봉동 358-14번지 1층",
+    "price": 5500,
+    "priceText": "순두부찌개 5,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 5,500원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 9:00; 화요일: 오전 9:00 ~ 오후 9:00 …",
+    "menu": "순두부찌개 5,500원",
+    "tel": "+82 62-266-1648",
+    "mapUrl": "https://maps.google.com/?cid=12201457797187468083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Gwangju — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_8",
+    "city": "광주",
+    "gu": "서구",
+    "name": "차돌집",
+    "sub": "된장찌개 · 광주광역시 서구 내방동 305-3번지 1층",
+    "price": 6000,
+    "priceText": "된장찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 6,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오후 4:20~10:00; 화요일: 오후 4:20~10:00 …",
+    "menu": "된장찌개 6,000원",
+    "tel": "+82 62-375-4292",
+    "mapUrl": "https://maps.google.com/?cid=2340390612070360830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Gwangju — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_9",
+    "city": "광주",
+    "gu": "북구",
+    "name": "털보하우스",
+    "sub": "김치찌개 · 광주광역시 북구 용봉동 141-3",
+    "price": 6500,
+    "priceText": "김치찌개 6,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 6,500원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "김치찌개 6,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13512285542388236059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_10",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "고인돌",
+    "sub": "김치찌개 · 광주광역시 광산구 삼거동 산50",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 2.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 62-953-1466",
+    "mapUrl": "https://maps.google.com/?cid=4406584586832551956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 2.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_11",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "팔팔참숯구이",
+    "sub": "김치찌개 · 광주광역시 광산구 수완동 1229",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오후 5:00 ~ 오전 12:00; 화요일: 오후 5:00 ~ 오전 12:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 50-71474-8839",
+    "mapUrl": "https://maps.google.com/?cid=14116400716384620012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_12",
+    "city": "광주",
+    "gu": "동구",
+    "name": "수라상",
+    "sub": "순두부 · 광주광역시 동구 서석동 42-13",
+    "price": 7000,
+    "priceText": "순두부 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 7,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "순두부 7,000원",
+    "tel": "+82 62-234-2002",
+    "mapUrl": "https://maps.google.com/?cid=3905519697006226362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_광주_13",
+    "city": "광주",
+    "gu": "북구",
+    "name": "너랑나랑",
+    "sub": "김치찌개 · 광주광역시 북구 호동로 9",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 62-267-2005",
+    "mapUrl": "https://maps.google.com/?cid=18341774633048271140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_14",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "가야산식육식당",
+    "sub": "김치찌개 · 대구광역시",
+    "price": 3000,
+    "priceText": "김치찌개 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 3,000원.",
+    "rating": "구글 4.6/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 3,000원",
+    "tel": "+82 53-656-6166",
+    "mapUrl": "https://maps.google.com/?cid=12623189311727850796&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_15",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "따뜻한 밥상",
+    "sub": "김치찌개 · 대구광역시 달서구 성당동 54-1",
+    "price": 3000,
+    "priceText": "김치찌개 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 3,000원.",
+    "rating": "구글 2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치찌개 3,000원",
+    "tel": "+82 53-626-5292",
+    "mapUrl": "https://maps.google.com/?cid=3119946469201211927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_16",
+    "city": "대구",
+    "gu": "달성군",
+    "name": "머슴분식",
+    "sub": "김치찌개 · 대구광역시 달성군 논공읍 금포리 2406-58",
+    "price": 3000,
+    "priceText": "김치찌개 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 3,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 3,000원",
+    "tel": "+82 53-616-4060",
+    "mapUrl": "https://maps.google.com/?cid=4119356342482958923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_17",
+    "city": "대구",
+    "gu": "동구",
+    "name": "일미식당",
+    "sub": "김치찌개 · 대구광역시 중구 동인동1가 307-1",
+    "price": 5000,
+    "priceText": "김치찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 9:30; 화요일: 오전 11:30 ~ 오후 9:30 …",
+    "menu": "김치찌개 5,000원",
+    "tel": "+82 53-427-1320",
+    "mapUrl": "https://maps.google.com/?cid=5758894366811016014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_18",
+    "city": "대구",
+    "gu": "서구",
+    "name": "세한이네",
+    "sub": "김치찌개 · 대구광역시 서구 내당1동 219-6",
+    "price": 5900,
+    "priceText": "김치찌개 5,900원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,900원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오전 2:00; 화요일: 오전 11:00 ~ 오전 2:00 …",
+    "menu": "김치찌개 5,900원",
+    "tel": "+82 53-656-2119",
+    "mapUrl": "https://maps.google.com/?cid=9391463584849397091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩5,900 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_19",
+    "city": "대구",
+    "gu": "군위군",
+    "name": "서민숯불",
+    "sub": "청국장 · 경상북도 군위군 군위읍 중앙5길 8-31",
+    "price": 6000,
+    "priceText": "청국장 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 6,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "청국장 6,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17029060602345536902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daegu — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_20",
+    "city": "대구",
+    "gu": "서구",
+    "name": "이모김밥",
+    "sub": "된장찌개 · 대구광역시",
+    "price": 6000,
+    "priceText": "된장찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 6,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "된장찌개 6,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17432902048978240340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daegu — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_21",
+    "city": "대구",
+    "gu": "중구",
+    "name": "지정식당",
+    "sub": "순두부 · 대구광역시 중구 동성로3가 36-1",
+    "price": 6000,
+    "priceText": "순두부 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 6,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "순두부 6,000원",
+    "tel": "+82 53-255-8761",
+    "mapUrl": "https://maps.google.com/?cid=13036569831029419091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Daegu — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_22",
+    "city": "대구",
+    "gu": "군위군",
+    "name": "한마음식당",
+    "sub": "김치찌개 · 대구광역시 군위읍 중앙길 56-16",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 54-382-8675",
+    "mapUrl": "https://maps.google.com/?cid=10637688622999865359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_23",
+    "city": "대구",
+    "gu": "남구",
+    "name": "맘스키친 사랑담은",
+    "sub": "순두부 · 대구광역시 남구 대명동 번지 1층 2287-23",
+    "price": 7000,
+    "priceText": "순두부 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 7,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순두부 7,000원",
+    "tel": "+82 70-4050-7870",
+    "mapUrl": "https://maps.google.com/?cid=6812072237763223642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_24",
+    "city": "대구",
+    "gu": "남구",
+    "name": "영선식당",
+    "sub": "청국장 · 대구광역시 남구 대명동 1999-2",
+    "price": 7000,
+    "priceText": "청국장 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 7,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오후 4:00 ~ 오전 12:00; 화요일: 오후 4:00 ~ 오전 12:00 …",
+    "menu": "청국장 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=18119436856962273574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_25",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "해바라기식당",
+    "sub": "청국장 · 대구광역시 신당동 1731-3번지 달서구 대구광역시",
+    "price": 7000,
+    "priceText": "청국장 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 7,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "청국장 7,000원",
+    "tel": "+82 53-586-2737",
+    "mapUrl": "https://maps.google.com/?cid=9424184622163220483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_26",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "호야식당",
+    "sub": "된장찌개 · 대구광역시 달서구 대명천로42길 16",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "된장찌개 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8115039463258642874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대구_27",
+    "city": "대구",
+    "gu": "달성군",
+    "name": "수연정식식당",
+    "sub": "된장찌개 · 대구광역시 옥포면 간경리 830-1번지 1층 달성군 대구광역시",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "+82 53-614-5255",
+    "mapUrl": "https://maps.google.com/?cid=3996497874879069642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daegu — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_28",
+    "city": "대전",
+    "gu": "중구",
+    "name": "뚝방국수",
+    "sub": "김치찌개 · 대전광역시 유성구 원내동 334-11",
+    "price": 5000,
+    "priceText": "김치찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:30; 화요일: 오전 11:00 ~ 오후 8:30 …",
+    "menu": "김치찌개 5,000원",
+    "tel": "+82 42-541-8855",
+    "mapUrl": "https://maps.google.com/?cid=6812954598254827617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_29",
+    "city": "대전",
+    "gu": "서구",
+    "name": "부부식당",
+    "sub": "찌개 · 대전광역시 서구 도마동 330-24번지",
+    "price": 6000,
+    "priceText": "찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 찌개 6,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "찌개 6,000원",
+    "tel": "+82 42-526-4328",
+    "mapUrl": "https://maps.google.com/?cid=16529705156603762407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Daejeon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_30",
+    "city": "대전",
+    "gu": "서구",
+    "name": "삼삼진국밥&포차",
+    "sub": "김치찌개 · 대전광역시 대덕구 한밭대로 1153",
+    "price": 6000,
+    "priceText": "김치찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 6,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "김치찌개 6,000원",
+    "tel": "+82 42-621-4325",
+    "mapUrl": "https://maps.google.com/?cid=16849217854212096481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_31",
+    "city": "대전",
+    "gu": "서구",
+    "name": "김밥천국",
+    "sub": "된장찌개 · 대전광역시 서구 갈마2동 361-2",
+    "price": 6500,
+    "priceText": "된장찌개 6,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 6,500원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "된장찌개 6,500원",
+    "tel": "+82 42-527-0600",
+    "mapUrl": "https://maps.google.com/?cid=17472411403345774279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daejeon — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_32",
+    "city": "대전",
+    "gu": "서구",
+    "name": "사랑방식당",
+    "sub": "청국장 · 대전광역시 용운동 354-14번지 동구 대전광역시",
+    "price": 6500,
+    "priceText": "청국장 6,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 6,500원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "청국장 6,500원",
+    "tel": "+82 42-284-6748",
+    "mapUrl": "https://maps.google.com/?cid=165161801877215179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daejeon — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_33",
+    "city": "대전",
+    "gu": "대덕구",
+    "name": "논추어탕",
+    "sub": "청국장 · 대전광역시",
+    "price": 7000,
+    "priceText": "청국장 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 7,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "청국장 7,000원",
+    "tel": "+82 42-623-5018",
+    "mapUrl": "https://maps.google.com/?cid=10506004710601106775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_34",
+    "city": "대전",
+    "gu": "대덕구",
+    "name": "두리두리식당",
+    "sub": "김치찌개 · 대전광역시",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 3.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 42-622-5863",
+    "mapUrl": "https://maps.google.com/?cid=10437824756723200502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_35",
+    "city": "대전",
+    "gu": "대덕구",
+    "name": "은진손두부",
+    "sub": "김치찌개 · 대전광역시 대덕구 덕암동 51-3",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 42-932-1744",
+    "mapUrl": "https://maps.google.com/?cid=11088839727982494105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_36",
+    "city": "대전",
+    "gu": "대덕구",
+    "name": "집밥",
+    "sub": "된장찌개 · 대전광역시 한남로 61",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 3.6/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "+82 42-622-3637",
+    "mapUrl": "https://maps.google.com/?cid=1652531773261913394&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.6/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_37",
+    "city": "대전",
+    "gu": "대덕구",
+    "name": "하늘정원",
+    "sub": "김치찌개 · 대전광역시",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 8:30; 화요일: 오전 9:00 ~ 오후 8:30 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 42-638-8285",
+    "mapUrl": "https://maps.google.com/?cid=2485089849729600498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_38",
+    "city": "대전",
+    "gu": "동구",
+    "name": "24시서울식당",
+    "sub": "순두부 · 대전광역시 동구 동서대로1695번길 53",
+    "price": 7000,
+    "priceText": "순두부 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 7,000원.",
+    "rating": "구글 1.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순두부 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=7916803223324565408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 1.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_39",
+    "city": "대전",
+    "gu": "서구",
+    "name": "뜰건너",
+    "sub": "김치찌개 · 대전광역시 복수동 505번지 1층 서구 대전광역시",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 42-587-3337",
+    "mapUrl": "https://maps.google.com/?cid=16424195712994352094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_40",
+    "city": "대전",
+    "gu": "서구",
+    "name": "명랑분식",
+    "sub": "청국장 · 대전광역시 서구 둔산로240번길 16",
+    "price": 7000,
+    "priceText": "청국장 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 7,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "청국장 7,000원",
+    "tel": "+82 42-472-5345",
+    "mapUrl": "https://maps.google.com/?cid=10284114669407957732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_대전_41",
+    "city": "대전",
+    "gu": "서구",
+    "name": "명성식당",
+    "sub": "된장찌개 · 대전광역시 서구 관저로 3-8",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13515419304600574894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Daejeon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_42",
+    "city": "부산",
+    "gu": "사상구",
+    "name": "정다옥설렁탕",
+    "sub": "순두부찌개 · 부산광역시 사상구 엄궁동 농산물시장로 22 csk빌딩 103호",
+    "price": 10000,
+    "priceText": "순두부찌개 10,000원",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 순두부찌개 10,000원.",
+    "rating": "구글 3.5/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "순두부찌개 10,000원",
+    "tel": "+82 51-623-1233",
+    "mapUrl": "https://maps.google.com/?cid=3217996440828824541&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_43",
+    "city": "부산",
+    "gu": "남구",
+    "name": "국수나라",
+    "sub": "된장찌개 · 부산광역시 KR 부산광역시 남구 대연동 898-2번지 1호 일부층",
+    "price": 4500,
+    "priceText": "된장찌개 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 4,500원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "된장찌개 4,500원",
+    "tel": "+82 51-628-9983",
+    "mapUrl": "https://maps.google.com/?cid=3982595852028308960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_44",
+    "city": "부산",
+    "gu": "남구",
+    "name": "뚱돈",
+    "sub": "김치찌개 · 부산광역시 남구 용호동 370 1번지",
+    "price": 5000,
+    "priceText": "김치찌개 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 5,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 5,000원",
+    "tel": "+82 70-4240-2017",
+    "mapUrl": "https://maps.google.com/?cid=15253068339035252664&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Busan — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_45",
+    "city": "부산",
+    "gu": "남구",
+    "name": "유성갈비",
+    "sub": "된장찌개 · 부산광역시 남구 대연동 968-16",
+    "price": 6000,
+    "priceText": "된장찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 6,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "된장찌개 6,000원",
+    "tel": "+82 51-611-1164",
+    "mapUrl": "https://maps.google.com/?cid=13545965469712821298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_46",
+    "city": "부산",
+    "gu": "동래구",
+    "name": "행복순두부",
+    "sub": "순두부 · 부산광역시 동래구 명장동 135 42번지 1층",
+    "price": 6000,
+    "priceText": "순두부 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 6,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순두부 6,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=12762450082764401884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_47",
+    "city": "부산",
+    "gu": "수영구",
+    "name": "압구정김밥",
+    "sub": "순두부찌개 · 부산광역시 수영구 남천동 5-23",
+    "price": 6000,
+    "priceText": "순두부찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 6,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "순두부찌개 6,000원",
+    "tel": "+82 51-628-6620",
+    "mapUrl": "https://maps.google.com/?cid=9940025477211220630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_48",
+    "city": "부산",
+    "gu": "연제구",
+    "name": "진미국수",
+    "sub": "순두부찌개 · 부산광역시 연제구 거제동 897-21",
+    "price": 6000,
+    "priceText": "순두부찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 6,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순두부찌개 6,000원",
+    "tel": "+82 51-505-9329",
+    "mapUrl": "https://maps.google.com/?cid=13882860603911776953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_49",
+    "city": "부산",
+    "gu": "중구",
+    "name": "대교식당",
+    "sub": "된장찌개 · 부산광역시 중구 충장대로4번길 8",
+    "price": 6000,
+    "priceText": "된장찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 6,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "된장찌개 6,000원",
+    "tel": "+82 51-469-0146",
+    "mapUrl": "https://maps.google.com/?cid=16402178845603040535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_50",
+    "city": "부산",
+    "gu": "강서구",
+    "name": "이리오리요",
+    "sub": "된장찌개 · 부산광역시 강서구 식만로 128",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 4.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 8:30; 화요일: 오전 11:30 ~ 오후 8:30 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "+82 10-9210-2215",
+    "mapUrl": "https://maps.google.com/?cid=7081411124685625945&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_51",
+    "city": "부산",
+    "gu": "강서구",
+    "name": "진영집",
+    "sub": "청국장 · 부산광역시 동래구 반송로240번길 18",
+    "price": 7000,
+    "priceText": "청국장 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 청국장 7,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 11:00; 화요일: 오전 11:30 ~ 오후 11:00 …",
+    "menu": "청국장 7,000원",
+    "tel": "+82 51-525-7918",
+    "mapUrl": "https://maps.google.com/?cid=14230750337816852882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "청국장",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "청국장 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_52",
+    "city": "부산",
+    "gu": "강서구",
+    "name": "한끼식당",
+    "sub": "순두부 · 부산광역시",
+    "price": 7000,
+    "priceText": "순두부 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 7,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "순두부 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=483219016570714293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_53",
+    "city": "부산",
+    "gu": "금정구",
+    "name": "금정한정식",
+    "sub": "된장찌개 · 부산광역시 금정구 금샘로 431",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 11:00; 화요일: 오전 10:00 ~ 오후 11:00 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "+82 51-516-1877",
+    "mapUrl": "https://maps.google.com/?cid=824784594088346362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_54",
+    "city": "부산",
+    "gu": "동래구",
+    "name": "아늑한식당",
+    "sub": "순두부찌개 · 부산광역시 동래구 온천동 164-49",
+    "price": 7000,
+    "priceText": "순두부찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 7,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순두부찌개 7,000원",
+    "tel": "+82 51-553-9461",
+    "mapUrl": "https://maps.google.com/?cid=6887597536927782857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_55",
+    "city": "부산",
+    "gu": "동래구",
+    "name": "초량화성갈비",
+    "sub": "김치찌개 · 부산광역시 동래구 사직제3동 152-24",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 51-504-4537",
+    "mapUrl": "https://maps.google.com/?cid=3880579559696707396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_56",
+    "city": "부산",
+    "gu": "부산진구",
+    "name": "우리식당",
+    "sub": "김치찌개 · 부산광역시 부산진구 복지로13번길 32 2층",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 51-892-2050",
+    "mapUrl": "https://maps.google.com/?cid=12409073142641110722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_57",
+    "city": "부산",
+    "gu": "북구",
+    "name": "강릉식당",
+    "sub": "된장찌개 · 부산광역시 북구 만덕1로 19",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 3.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:30 ~ 오후 10:00; 화요일: 오전 9:30 ~ 오후 10:00 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "+82 51-334-5558",
+    "mapUrl": "https://maps.google.com/?cid=16561518783633014099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_58",
+    "city": "부산",
+    "gu": "북구",
+    "name": "자연밥상",
+    "sub": "순두부찌개 · 부산광역시 북구 덕천동 355-8",
+    "price": 7000,
+    "priceText": "순두부찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 7,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "순두부찌개 7,000원",
+    "tel": "+82 51-361-5425",
+    "mapUrl": "https://maps.google.com/?cid=15445781856803226292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_59",
+    "city": "부산",
+    "gu": "사상구",
+    "name": "시골솥단지삼겹살",
+    "sub": "김치찌개 · 부산광역시 사상구 덕포동 777-5",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 51-302-1078",
+    "mapUrl": "https://maps.google.com/?cid=6573527844585447033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_부산_60",
+    "city": "부산",
+    "gu": "서구",
+    "name": "마을식당",
+    "sub": "순두부찌개 · 부산광역시 서구 구덕로321번길 64",
+    "price": 7000,
+    "priceText": "순두부찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 7,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "순두부찌개 7,000원",
+    "tel": "+82 51-253-6622",
+    "mapUrl": "https://maps.google.com/?cid=17477149692655645605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_61",
+    "city": "인천",
+    "gu": "옹진군",
+    "name": "하늘가든",
+    "sub": "찌개 · 인천광역시 KR 인천광역시 옹진군 영흥면 영흥로 251번길 24 하늘가",
+    "price": 10000,
+    "priceText": "찌개 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 찌개 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00; 화요일: 휴무일 …",
+    "menu": "찌개 10,000원 (추정)",
+    "tel": "+82 32-886-3916",
+    "mapUrl": "https://maps.google.com/?cid=7771376939759734320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Incheon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_62",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "현대식당",
+    "sub": "김치찌개 · 인천광역시 숭의동 182-11번지 남구 인천광역시",
+    "price": 4000,
+    "priceText": "김치찌개 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 4,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 4,000원",
+    "tel": "+82 32-888-6300",
+    "mapUrl": "https://maps.google.com/?cid=8750248534451513696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Incheon — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_63",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "고향식당",
+    "sub": "찌개 · 인천광역시 미추홀구 석정로301번길 37",
+    "price": 6000,
+    "priceText": "찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 찌개 6,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "찌개 6,000원",
+    "tel": "+82 32-863-0206",
+    "mapUrl": "https://maps.google.com/?cid=7453680709263854221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Incheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_64",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "얼레리꼴레리",
+    "sub": "찌개 · 인천광역시 미추홀구 석정로150번길 40",
+    "price": 6000,
+    "priceText": "찌개 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 찌개 6,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 7:30; 화요일: 오전 11:30 ~ 오후 7:30 …",
+    "menu": "찌개 6,000원",
+    "tel": "+82 32-887-9778",
+    "mapUrl": "https://maps.google.com/?cid=15045638251780528611&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Incheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_65",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "오거리식당",
+    "sub": "순두부 · 인천광역시",
+    "price": 6000,
+    "priceText": "순두부 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부 6,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00; 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "menu": "순두부 6,000원",
+    "tel": "+82 32-866-3118",
+    "mapUrl": "https://maps.google.com/?cid=7298790151961779159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부 in Incheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_66",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "어머니밥상",
+    "sub": "김치찌개 · 인천광역시 계산동 931-21번지 2층 903동 181층 925-12호 층 계양구 인천광역시",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 32-555-6330",
+    "mapUrl": "https://maps.google.com/?cid=7208662879950128505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Incheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_67",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "장뚝배기",
+    "sub": "순두부찌개 · 인천광역시 계양구 계산시장길 22 1층",
+    "price": 7000,
+    "priceText": "순두부찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 7,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00; 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "menu": "순두부찌개 7,000원",
+    "tel": "+82 32-549-2271",
+    "mapUrl": "https://maps.google.com/?cid=10557796253771523872&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Incheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_68",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "덩어리 김치찌개",
+    "sub": "김치찌개 · 인천광역시 남동구 구월말로 79-3 1층 일부호(만수동) 만수동 905-6",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=12063102773859260677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Incheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_69",
+    "city": "인천",
+    "gu": "부평구",
+    "name": "부평뼈해장국",
+    "sub": "된장찌개 · 인천광역시 부평구 부평대로 53 뼈반집 1층",
+    "price": 7000,
+    "priceText": "된장찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 7,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "된장찌개 7,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=18348449620026073311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Incheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_70",
+    "city": "인천",
+    "gu": "부평구",
+    "name": "부흥기사식당",
+    "sub": "동태찌개 · 인천광역시 부평구 부흥로 387",
+    "price": 7000,
+    "priceText": "동태찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 동태찌개 7,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "동태찌개 7,000원",
+    "tel": "+82 32-529-4127",
+    "mapUrl": "https://maps.google.com/?cid=712038106390841041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "동태찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "동태찌개 in Incheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_인천_71",
+    "city": "인천",
+    "gu": "강화군",
+    "name": "강화별법동태탕",
+    "sub": "찌개 · 인천광역시 강화군 강화읍 관청리 490-17",
+    "price": 8000,
+    "priceText": "찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 찌개 8,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "찌개 8,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8523680509049639646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "찌개 in Incheon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_72",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "엄마손김치찌개",
+    "sub": "김치찌개 · 전주시",
+    "price": 10000,
+    "priceText": "김치찌개 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 김치찌개 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:30; 화요일: 오전 10:00 ~ 오후 9:30 …",
+    "menu": "김치찌개 10,000원 (추정)",
+    "tel": "+82 50-71321-5946",
+    "mapUrl": "https://maps.google.com/?cid=12691661647101794021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Jeonju — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_73",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "청년식탁 사잇길",
+    "sub": "김치찌개 · 전북특별자치도 전주시 백제대로 563 2층 210호",
+    "price": 3000,
+    "priceText": "김치찌개 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 3,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 2:30, 오후 5:00~8:00; 화요일: 오전 11:00 ~ 오후 2:30, 오후 5:00~8:00 …",
+    "menu": "김치찌개 3,000원",
+    "tel": "+82 63-272-0214",
+    "mapUrl": "https://maps.google.com/?cid=12153130427822883827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Jeonju — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_74",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "최가돈",
+    "sub": "김치찌개 · 전북특별자치도 전주시 완산구 효자동2가",
+    "price": 7000,
+    "priceText": "김치찌개 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 7,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치찌개 7,000원",
+    "tel": "+82 63-227-5931",
+    "mapUrl": "https://maps.google.com/?cid=8300906667759175916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Jeonju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_75",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "만나별미",
+    "sub": "된장찌개 · 전북특별자치도 전주시 거마평로 122",
+    "price": 8000,
+    "priceText": "된장찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 8,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "된장찌개 8,000원",
+    "tel": "+82 63-224-9529",
+    "mapUrl": "https://maps.google.com/?cid=14207251400073139031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_76",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "만족",
+    "sub": "순두부찌개 · 전북특별자치도 전주시 완산구 풍남동 은행로 56",
+    "price": 8000,
+    "priceText": "순두부찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순두부찌개 8,000원.",
+    "rating": "구글 4.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "순두부찌개 8,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13901357277935269178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "순두부찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "순두부찌개 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_77",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "청라회관",
+    "sub": "김치찌개 · 전북특별자치도 전주시 완산구 서노송동 619-19",
+    "price": 8000,
+    "priceText": "김치찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 8,000원.",
+    "rating": "구글 3.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치찌개 8,000원",
+    "tel": "+82 63-286-3044",
+    "mapUrl": "https://maps.google.com/?cid=8234171869544871507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_78",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "춘향골밥상",
+    "sub": "된장찌개 · 전주시",
+    "price": 8000,
+    "priceText": "된장찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 된장찌개 8,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 9:00; 화요일: 오전 11:30 ~ 오후 9:00 …",
+    "menu": "된장찌개 8,000원",
+    "tel": "+82 63-255-8500",
+    "mapUrl": "https://maps.google.com/?cid=16929769863548780097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "된장찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "된장찌개 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "jjr_전주_79",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "향촌",
+    "sub": "김치찌개 · 전주시",
+    "price": 8000,
+    "priceText": "김치찌개 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치찌개 8,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "김치찌개 8,000원",
+    "tel": "+82 63-252-5733",
+    "mapUrl": "https://maps.google.com/?cid=3703034401592744141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "김치찌개",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "김치찌개 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
   }
 ]
