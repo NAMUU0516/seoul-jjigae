@@ -228,7 +228,7 @@
           <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
         </div>
       </div>
-      <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단<br>현실 반응을 찾아서.</div>
+      <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
       <div class="search-drawer" id="searchDrawer"><input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" /></div>
       <div class="controls">
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
@@ -366,7 +366,7 @@
       const lb = document.getElementById('langBtn');
       if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
       document.getElementById('appTitle').textContent = en ? 'Seoul Jjigae Guide' : '찌개값 · 서울 한끼';
-      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단<br>현실 반응을 찾아서.';
+      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
       document.getElementById('stripNote').textContent = en ? 'Cheapest first · Closed at bottom' : '싼 순서 정렬 · 휴무는 맨 아래';
