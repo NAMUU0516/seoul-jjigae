@@ -214,9 +214,9 @@
         ['c3','몇 년 후에도 계속','For years to come']
       ]},
       { labelKo: '4 · 섬세한 아쉬움 (균형)', labelEn: '4 · Subtle Notes', soft: true, items: [
-        ['r1','내 입엔 간이 진함','Rich for my palate'],
+        ['r1','자리가 조금 좁음','Cozy / tight seating'],
         ['r2','차분한 분위기는 아닌 듯','Lively, not quiet'],
-        ['r3','응대가 조금 투박함','Brisk service']
+        ['r3','기대보단 평범했음','Ordinary for the hype']
       ]}
     ];
     const getMyTags = sid => {
@@ -413,6 +413,7 @@
       const jbox = document.getElementById('juiceBox');
       if (jbox) {
         const rowOf = k => k.charAt(0);
+        const CONFLICTS = { r3: ['c2','c3'], c2: ['r3'], c3: ['r3'] };
         const syncJuiceUI = (mine) => {
           jbox.querySelectorAll('[data-jkey]').forEach(b => b.classList.toggle('on', mine.has(b.getAttribute('data-jkey'))));
           const limEl = document.getElementById('juiceLimit');
@@ -437,22 +438,23 @@
               syncCounts(await bumpStat(p.id, k, -1));
               return;
             }
+            const toRemove = [];
             const prevSame = [...mine].find(x => rowOf(x) === r);
-            if (prevSame) {
-              mine.delete(prevSame);
-              mine.add(k);
-              saveMyTags(p.id, mine);
-              syncJuiceUI(mine);
-              if (msgEl) msgEl.textContent = en ? 'Updated this row.' : '이 줄의 선택을 바꿨어요.';
-              await bumpStat(p.id, prevSame, -1);
-              syncCounts(await bumpStat(p.id, k, 1));
-            } else {
-              mine.add(k);
-              saveMyTags(p.id, mine);
-              syncJuiceUI(mine);
-              if (msgEl) msgEl.textContent = '';
-              syncCounts(await bumpStat(p.id, k, 1));
+            if (prevSame) toRemove.push(prevSame);
+            (CONFLICTS[k] || []).forEach(ck => { if (mine.has(ck) && !toRemove.includes(ck)) toRemove.push(ck); });
+            toRemove.forEach(rk => mine.delete(rk));
+            mine.add(k);
+            saveMyTags(p.id, mine);
+            syncJuiceUI(mine);
+            if (msgEl) {
+              msgEl.textContent = toRemove.length > 0
+                ? (prevSame && toRemove.length === 1
+                    ? (en ? 'Updated this row.' : '이 줄의 선택을 바꿨어요.')
+                    : (en ? 'Swapped conflicting note.' : '상반된 표현이라 방금 고른 항목으로 바꿨어요.'))
+                : '';
             }
+            for (const rk of toRemove) { await bumpStat(p.id, rk, -1); }
+            syncCounts(await bumpStat(p.id, k, 1));
           });
         });
       }
