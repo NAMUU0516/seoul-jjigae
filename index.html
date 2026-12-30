@@ -99,7 +99,17 @@
 
     .lang-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; cursor:pointer; }
     .lang-btn.en { background:var(--ink); color:#fff; }
-  </style>
+  
+.save-note {
+  font-size: 11px; color: #7a7266; text-align: center;
+  margin: 4px 0 8px; line-height: 1.35; letter-spacing: -0.01em;
+}
+.sheet-save-note {
+  font-size: 11px; color: #7a7266; text-align: center;
+  margin: -2px 0 10px; line-height: 1.35;
+}
+
+</style>
 </head>
 <body>
   <main class="app">
@@ -118,6 +128,7 @@
         <button class="chip-btn saved-chip" id="savedFilterBtn" type="button">📌 찜 0</button>
         <button class="chip-btn visited-chip" id="visitedFilterBtn" type="button">👣 다녀옴 0</button>
       </div>
+      <div id="saveNote" class="save-note">로그인 없이 이 기기에 바로 저장돼요 · 기록 삭제 시 초기화</div>
       <nav class="districts" id="guNav" aria-label="자치구 선택"></nav>
     </header>
     <div class="strip">
@@ -167,6 +178,7 @@
       const sb = document.getElementById('savedFilterBtn'), vb = document.getElementById('visitedFilterBtn');
       if (sb) { sb.textContent = en ? `📌 Saved ${SAVED.size}` : `📌 찜 ${SAVED.size}`; sb.classList.toggle('active', onlySaved); }
       if (vb) { vb.textContent = en ? `👣 Visited ${VISITED.size}` : `👣 다녀옴 ${VISITED.size}`; vb.classList.toggle('active', onlyVisited); }
+      const sn = document.getElementById('saveNote'); if (sn) sn.textContent = en ? 'Saved on this device, no login needed · resets if data cleared' : '로그인 없이 이 기기에 바로 저장돼요 · 기록 삭제 시 초기화';
     }
     try { const wd = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short'}).format(new Date()); const m={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}; if(wd in m) dayIdx=m[wd]; } catch(_){}
 
