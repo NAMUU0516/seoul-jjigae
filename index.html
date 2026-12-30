@@ -178,20 +178,6 @@
 .notes-hint { font-size: 10px; color: #8c8172; margin-top: 5px; }
 
 
-/* === 품위 있는 1.1초 한지 오프닝 표지 === */
-.splash-icon {
-  width: 104px; height: 104px; border-radius: 26px;
-  box-shadow: 0 10px 28px rgba(28,25,20,0.10);
-  opacity: 0; transform: translateY(10px) scale(0.96);
-  animation: splashRise 0.7s ease forwards;
-}
-.splash-sub {
-  font-size: 13px; font-weight: 600; color: #5c5347; letter-spacing: -0.01em;
-  text-align: center; line-height: 1.5; word-break: keep-all;
-  opacity: 0; transform: translateY(8px);
-  animation: splashRise 0.7s ease 0.24s forwards;
-}
-@keyframes splashRise { to { opacity: 1; transform: translateY(0) scale(1); } }
 .sub { word-break: keep-all; }
 
 
@@ -202,15 +188,6 @@
   </style>
 </head>
 <body>
-  <script>
-    (function(){
-      const sc = document.getElementById('splashCover');
-      if (!sc) return;
-      const done = () => sc.classList.add('hide');
-      sc.addEventListener('click', done);
-      setTimeout(done, 1650);
-    })();
-  </script>
   <main class="app">
     <header class="receipt-head">
       <div class="head-top">
