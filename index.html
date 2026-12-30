@@ -177,9 +177,47 @@
 }
 .notes-hint { font-size: 10px; color: #8c8172; margin-top: 5px; }
 
+
+/* === 품위 있는 1.1초 한지 오프닝 표지 === */
+.splash-cover {
+  position: fixed; inset: 0; z-index: 9999;
+  background: #f6f1e7;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  opacity: 1; transition: opacity 0.65s ease, visibility 0.65s ease;
+  cursor: pointer;
+}
+.splash-cover.hide { opacity: 0; visibility: hidden; pointer-events: none; }
+.splash-icon {
+  width: 88px; height: 88px; border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(28,25,20,0.10);
+  opacity: 0; transform: translateY(10px) scale(0.96);
+  animation: splashRise 0.55s ease forwards;
+}
+.splash-sub {
+  font-size: 13px; font-weight: 600; color: #5c5347; letter-spacing: -0.01em;
+  text-align: center; line-height: 1.5; word-break: keep-all;
+  opacity: 0; transform: translateY(8px);
+  animation: splashRise 0.55s ease 0.16s forwards;
+}
+@keyframes splashRise { to { opacity: 1; transform: translateY(0) scale(1); } }
+.sub { word-break: keep-all; }
+
 </style>
 </head>
 <body>
+  <div class="splash-cover" id="splashCover" aria-hidden="true">
+    <img class="splash-icon" src="icon-192.png" alt="찌개값.">
+    <div class="splash-sub">서울 25개 구 219곳<br>먼저 다녀온 이의 정직한 한 끼</div>
+  </div>
+  <script>
+    (function(){
+      const sc = document.getElementById('splashCover');
+      if (!sc) return;
+      const done = () => sc.classList.add('hide');
+      sc.addEventListener('click', done);
+      setTimeout(done, 1150);
+    })();
+  </script>
   <main class="app">
     <header class="receipt-head">
       <div class="head-top">
@@ -190,7 +228,7 @@
           <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
         </div>
       </div>
-      <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="tagline" id="appTagline">찌개값이 궁금하고 식상한 맛집 운운보단<br>현실 반응을 찾아서.</div>
       <div class="search-drawer" id="searchDrawer"><input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" /></div>
       <div class="controls">
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
@@ -328,7 +366,7 @@
       const lb = document.getElementById('langBtn');
       if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
       document.getElementById('appTitle').textContent = en ? 'Seoul Jjigae Guide' : '찌개값 · 서울 한끼';
-      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
+      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '찌개값이 궁금하고 식상한 맛집 운운보단<br>현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
       document.getElementById('stripNote').textContent = en ? 'Cheapest first · Closed at bottom' : '싼 순서 정렬 · 휴무는 맨 아래';
