@@ -442,7 +442,7 @@
       const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(p.gu + ' ' + p.name)}`;
       const en = LANG === 'en'; const gmapBase = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`; const gmapUrl = en ? (gmapBase + (gmapBase.includes('?')?'&':'?') + 'hl=en') : gmapBase;
       const hasPolle = (p.sources||[]).some(s => (s.url||'').includes('polle.com'));
-      const srcHtml = (p.sources||[]).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
+      const srcHtml = (p.sources||[]).filter(s => !/구글|google/i.test(s.label||'')).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
       const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">${en?"Call":"전화"}</a>` : `<span class="act-btn off">${en?"No Phone":"전화 미등록"}</span>`;
       document.getElementById('sheetBody').innerHTML = `
         <div class="sheet-head">
