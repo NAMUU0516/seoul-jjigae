@@ -343,7 +343,7 @@
           </div>
           <div class="tile-bottom"><div class="tile-name">${p.name}</div></div>
         </button>`;
-      }).join('') || '<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#6b6357;font-weight:700;">${en?"No matching spots found.":"조건에 맞는 찌개집이 없어요."}</div>';
+      }).join('') || `<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#6b6357;font-weight:700;">${en ? "No matching spots found." : "조건에 맞는 찌개집이 없어요."}</div>`;
       document.querySelectorAll('.tile').forEach(btn => btn.addEventListener('click', () => openDetail(btn.dataset.id)));
     }
 
@@ -473,8 +473,8 @@
 
     document.getElementById('searchInput').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
     document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); });
-    document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; render(); });
-    document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; render(); });
+    document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; if (onlySaved) onlyVisited = false; render(); });
+    document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; if (onlyVisited) onlySaved = false; render(); });
     document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('jjigae_lang',LANG);}catch(_){} buildGuNav(); render(); });
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
