@@ -527,7 +527,7 @@
       const jbox = document.getElementById('juiceBox');
       if (jbox) {
         const rowOf = k => k.charAt(0);
-        const CONFLICTS = { r3: ['c2','c3'], c2: ['r3'], c3: ['r3'] };
+        const CONFLICTS = { r3: ['s1','s2','s3','m1','m2','m3','c1','c2','c3'], s1:['r3'], s2:['r3'], s3:['r3'], m1:['r3'], m2:['r3'], m3:['r3'], c1:['r3'], c2:['r3'], c3:['r3'] };
         const syncJuiceUI = (mine) => {
           jbox.querySelectorAll('[data-jkey]').forEach(b => b.classList.toggle('on', mine.has(b.getAttribute('data-jkey'))));
           const limEl = document.getElementById('juiceLimit');
