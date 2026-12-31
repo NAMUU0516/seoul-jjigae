@@ -488,8 +488,8 @@
         </div>
         <div class="notes-wrap" id="notesWrap">
           <div class="notes-tabs">
-            <button type="button" class="notes-toggle eden" id="edenToggle"><span>${en ? 'Pickle AI reviewed public notes &amp; feedback' : '참고사항, 현장의견을 피클AI가 확인해 보았습니다'}</span></button>
-            <div class="notes-panel eden-panel" id="edenPanel" hidden style="margin-top:0;">
+            <button type="button" class="notes-toggle eden active" id="edenToggle"><span>${en ? 'Pickle AI reviewed public notes &amp; feedback' : '참고사항, 현장의견을 피클AI가 확인해 보았습니다'}</span></button>
+            <div class="notes-panel eden-panel" id="edenPanel" style="margin-top:0;">
               <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "No extra note recorded for this spot yet." : "아직 따로 적어 둔 확인 메모가 없어요.")}</div>
             </div>
             <button type="button" class="notes-toggle" id="notesToggle"><span>${en ? 'Not gossiping, just a fair nag' : '뒷소리하기 싫은데 잔소린 하려고'}</span></button>
