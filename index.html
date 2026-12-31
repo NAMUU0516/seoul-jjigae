@@ -148,14 +148,22 @@
 .juice-msg { font-size: 11px; color: #8f3a2e; text-align: center; margin-top: 6px; min-height: 15px; }
 
 
-/* === 접이식 한 줄 남기기 서랍 === */
+/* === 접이식 이든의 잔소리☆ · 손님의 잔소리 서랍 === */
 .notes-wrap { margin: 8px 0 12px; }
+.notes-kicker { font-size: 11px; font-weight: 800; color: #5c5347; text-align: center; margin: 0 0 6px; letter-spacing: -0.01em; }
+.notes-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .notes-toggle {
   width: 100%; appearance: none; background: transparent; border: 1.2px dashed #cfc2ab;
-  color: #5c5347; border-radius: 10px; padding: 9px 12px; font-size: 12px; font-weight: 700;
-  cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center;
+  color: #5c5347; border-radius: 10px; padding: 9px 8px; font-size: 11px; font-weight: 700; line-height: 1.25;
+  cursor: pointer; text-align: center; display: flex; justify-content: center; align-items: center;
+  font-family: inherit; word-break: keep-all;
 }
+.notes-toggle.eden { border-style: solid; border-color: #d6c39c; background: #faf4e6; color: #5f4719; }
+.notes-toggle.active { background: #1c1914; border-color: #1c1914; border-style: solid; color: #f6f1e7; }
 .notes-panel { margin-top: 8px; padding: 11px; border: 1.2px solid #dfd4bf; border-radius: 10px; background: #fffdf8; }
+.notes-panel.eden-panel { border-color: #d6c39c; background: #fcf8ee; }
+.eden-note-body { font-size: 12px; line-height: 1.55; color: #3a3228; white-space: pre-line; }
+.eden-note-sub { font-size: 10px; color: #8c8172; margin-top: 6px; }
 .notes-panel[hidden] { display: none; }
 .notes-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
 .note-item {
@@ -480,10 +488,11 @@
           <div class="juice-msg" id="juiceMsg"></div>
         </div>
         <div class="notes-wrap" id="notesWrap">
-          <button type="button" class="notes-toggle" id="notesToggle">
-            <span>${en ? '▸ Not gossiping, just a fair nag (60 chars)' : '▸ 뒷소리하기 싫은데 잔소린 하려고 (60자)'}</span>
-            <span id="notesArrow">열기</span>
-          </button>
+          <div class="notes-kicker">${en ? 'Not gossiping, just a fair nag' : '뒷소리하기 싫은데 잔소린 하려고'}</div>
+          <div class="notes-tabs">
+            <button type="button" class="notes-toggle eden" id="edenToggle">${en ? "Eden's nag ☆" : '이든의 잔소리☆'}</button>
+            <button type="button" class="notes-toggle" id="notesToggle">${en ? "Guest's nag" : '손님의 잔소리'}</button>
+          </div>
           <div class="notes-panel" id="notesPanel" hidden>
             <div class="notes-list" id="notesList"></div>
             <div class="notes-form">
@@ -491,6 +500,10 @@
               <button type="button" class="notes-send" id="notesSend">${en ? 'Post' : '남기기'}</button>
             </div>
             <div class="notes-hint" id="notesHint">${en ? 'No login · links/phone blocked · auto-hidden at 3 reports' : '로그인 없음 · 링크/전화번호 차단 · 부적절한 글은 확인 후 삭제'}</div>
+          </div>
+          <div class="notes-panel eden-panel" id="edenPanel" hidden>
+            <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "Eden hasn't left a personal nag for this spot yet.\nIf you've been, drop the first line in Guest's nag!" : "아직 이 집엔 이든이 따로 적어 둔 잔소리가 없어요.\n먼저 다녀오셨다면 오른쪽 ‘손님의 잔소리’에 첫 한 줄을 남겨 주세요!")}</div>
+            <div class="eden-note-sub">${en ? 'Verified facts sit in the pink box above.' : '기본 영업·가격 확인은 위 ‘먼저 확인해 둔 사실’에 있어요.'}</div>
           </div>
         </div>
         <div class="verify-row">
@@ -564,12 +577,13 @@
 
       
       const nt = document.getElementById('notesToggle');
+      const et = document.getElementById('edenToggle');
       const np = document.getElementById('notesPanel');
+      const ep = document.getElementById('edenPanel');
       const nl = document.getElementById('notesList');
       const ni = document.getElementById('notesInput');
       const ns = document.getElementById('notesSend');
       const nh = document.getElementById('notesHint');
-      const na = document.getElementById('notesArrow');
       if (nt && np) {
         let loadedNotes = false;
         const escNote = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -588,14 +602,24 @@
         nt.addEventListener('click', async () => {
           const open = np.hasAttribute('hidden');
           if (open) {
-            np.removeAttribute('hidden');
-            if (na) na.textContent = en ? 'Close' : '닫기';
+            np.removeAttribute('hidden'); nt.classList.add('active');
+            if (ep) { ep.setAttribute('hidden', ''); et.classList.remove('active'); }
             if (!loadedNotes) { loadedNotes = true; nl.innerHTML = `<div style="font-size:11px;color:#8c8172;">${en ? 'Loading...' : '불러오는 중...'}</div>`; renderNoteItems(await loadNotes(p.id)); }
           } else {
-            np.setAttribute('hidden', '');
-            if (na) na.textContent = en ? 'Open' : '열기';
+            np.setAttribute('hidden', ''); nt.classList.remove('active');
           }
         });
+        if (et && ep) {
+          et.addEventListener('click', () => {
+            const open = ep.hasAttribute('hidden');
+            if (open) {
+              ep.removeAttribute('hidden'); et.classList.add('active');
+              np.setAttribute('hidden', ''); nt.classList.remove('active');
+            } else {
+              ep.setAttribute('hidden', ''); et.classList.remove('active');
+            }
+          });
+        }
         ns.addEventListener('click', async () => {
           const txt = (ni.value || '').trim();
           if (txt.length < 2) { nh.textContent = en ? 'Write at least 2 characters.' : '두 글자 이상 적어 주세요.'; return; }
