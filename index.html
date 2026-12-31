@@ -397,8 +397,8 @@
       const day = DAYS[dayIdx];
       const en = LANG === 'en'; syncLangUI(); document.getElementById('dayBtn').textContent = en ? day.en : day.label;
       let list = ALL_SHOPS.filter(s => {
-        if ((s.city || '서울') !== activeCity) return false;
-        if (activeGu !== 'all' && s.gu !== activeGu) return false;
+        if (!onlySaved && !onlyVisited && (s.city || '서울') !== activeCity) return false;
+        if (!onlySaved && !onlyVisited && activeGu !== 'all' && s.gu !== activeGu) return false;
         if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
         if (onlyOfficial && !isOfficial(s)) return false;
         if (onlySaved && !SAVED.has(s.id)) return false;
