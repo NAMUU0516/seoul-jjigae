@@ -193,7 +193,7 @@
       <div class="head-top">
         <h1 class="title" id="appTitle">찌개값 · 전국 한끼</h1>
         <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
-          <div class="count-pill mono" id="countPill">25개 구 · 237곳</div>
+          <div class="count-pill mono" id="countPill">17개 시·도 · 479곳</div>
           <button class="search-toggle" id="searchToggleBtn" type="button" aria-label="검색" title="검색">🔍</button>
           <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
         </div>
@@ -374,9 +374,10 @@
     function buildGuNav() {
       const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
       const gus = [...new Set(cityShops.map(s => s.gu))];
+      const isProv = ['경기','강원','충북','충남','전북','전남','경북','경남','제주','세종'].includes(activeCity);
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?gus.length+' districts':gus.length+'개 구'} · ${ALL_SHOPS.length}</button>` +
-        gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?(isProv?gus.length+' cities':gus.length+' districts'):(isProv?gus.length+'개 시·군':gus.length+'개 구·군')} · ${cityShops.length}</button>` +
+        gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${cityShops.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
         b.classList.add('active');
