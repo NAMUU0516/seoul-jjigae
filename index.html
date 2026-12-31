@@ -490,8 +490,8 @@
         <div class="notes-wrap" id="notesWrap">
           <div class="notes-kicker">${en ? 'Not gossiping, just a fair nag' : '뒷소리하기 싫은데 잔소린 하려고'}</div>
           <div class="notes-tabs">
-            <button type="button" class="notes-toggle eden" id="edenToggle">${en ? "Eden's nag ☆" : '이든의 잔소리☆'}</button>
-            <button type="button" class="notes-toggle" id="notesToggle">${en ? "Guest's nag" : '손님의 잔소리'}</button>
+            <button type="button" class="notes-toggle eden" id="edenToggle">${en ? 'Checked by Pickle AI' : '피클AI 확인'}</button>
+            <button type="button" class="notes-toggle" id="notesToggle">${en ? "Guest's note" : '방문자 한 줄'}</button>
           </div>
           <div class="notes-panel" id="notesPanel" hidden>
             <div class="notes-list" id="notesList"></div>
@@ -502,8 +502,9 @@
             <div class="notes-hint" id="notesHint">${en ? 'No login · links/phone blocked · auto-hidden at 3 reports' : '로그인 없음 · 링크/전화번호 차단 · 부적절한 글은 확인 후 삭제'}</div>
           </div>
           <div class="notes-panel eden-panel" id="edenPanel" hidden>
-            <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "Eden hasn't left a personal nag for this spot yet.\nIf you've been, drop the first line in Guest's nag!" : "아직 이 집엔 이든이 따로 적어 둔 잔소리가 없어요.\n먼저 다녀오셨다면 오른쪽 ‘손님의 잔소리’에 첫 한 줄을 남겨 주세요!")}</div>
-            <div class="eden-note-sub">${en ? 'Verified facts sit in the pink box above.' : '기본 영업·가격 확인은 위 ‘먼저 확인해 둔 사실’에 있어요.'}</div>
+            <div class="eden-note-sub" style="margin:0 0 6px;color:#5f4719;font-weight:700;">${en ? 'Pickle AI reviewed public notes &amp; feedback.' : '참고 사항·현장 의견을 피클AI가 확인해 보았습니다.'}</div>
+            <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "No extra note recorded for this spot yet.\nIf you've been, share a quick line under Guest's note!" : "아직 이 집엔 따로 적어 둔 확인 메모가 없어요.\n먼저 다녀오셨다면 오른쪽 ‘방문자 한 줄’에 남겨 주세요!")}</div>
+            <div class="eden-note-sub">${en ? 'Core hours &amp; prices sit in the pink box above.' : '기본 영업·가격 확인은 위 ‘먼저 확인해 둔 사실’에 있어요.'}</div>
           </div>
         </div>
         <div class="verify-row">
