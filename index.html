@@ -151,11 +151,11 @@
 /* === 접이식 이든의 잔소리☆ · 손님의 잔소리 서랍 === */
 .notes-wrap { margin: 8px 0 12px; }
 .notes-kicker { font-size: 11px; font-weight: 800; color: #5c5347; text-align: center; margin: 0 0 6px; letter-spacing: -0.01em; }
-.notes-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.notes-tabs { display: flex; flex-direction: column; gap: 6px; }
 .notes-toggle {
   width: 100%; appearance: none; background: transparent; border: 1.2px dashed #cfc2ab;
-  color: #5c5347; border-radius: 10px; padding: 9px 8px; font-size: 11px; font-weight: 700; line-height: 1.25;
-  cursor: pointer; text-align: center; display: flex; justify-content: center; align-items: center;
+  color: #5c5347; border-radius: 10px; padding: 10px 12px; font-size: 12px; font-weight: 700; line-height: 1.3;
+  cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center;
   font-family: inherit; word-break: keep-all;
 }
 .notes-toggle.eden { border-style: solid; border-color: #d6c39c; background: #faf4e6; color: #5f4719; }
@@ -488,23 +488,21 @@
           <div class="juice-msg" id="juiceMsg"></div>
         </div>
         <div class="notes-wrap" id="notesWrap">
-          <div class="notes-kicker">${en ? 'Not gossiping, just a fair nag' : '뒷소리하기 싫은데 잔소린 하려고'}</div>
           <div class="notes-tabs">
-            <button type="button" class="notes-toggle eden" id="edenToggle">${en ? 'Checked by Pickle AI' : '피클AI 확인'}</button>
-            <button type="button" class="notes-toggle" id="notesToggle">${en ? "Guest's note" : '방문자 한 줄'}</button>
-          </div>
-          <div class="notes-panel" id="notesPanel" hidden>
-            <div class="notes-list" id="notesList"></div>
-            <div class="notes-form">
-              <input type="text" maxlength="60" class="notes-input" id="notesInput" placeholder="${en ? 'e.g. Kimchi refill is self-serve' : '예: 아침 7시면 육수 끝남, 김치 셀프'}" />
-              <button type="button" class="notes-send" id="notesSend">${en ? 'Post' : '남기기'}</button>
+            <button type="button" class="notes-toggle eden" id="edenToggle"><span>${en ? '▸ Pickle AI reviewed public notes &amp; feedback' : '▸ 참고사항, 현장의견을 피클AI가 확인해 보았습니다'}</span></button>
+            <div class="notes-panel eden-panel" id="edenPanel" hidden style="margin-top:0;">
+              <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "No extra note recorded for this spot yet.\nIf you've been, leave the first line below!" : "아직 이 집엔 따로 적어 둔 확인 메모가 없어요.\n먼저 다녀오셨다면 아래 칸에 첫 한 줄을 남겨 주세요!")}</div>
+              <div class="eden-note-sub">${en ? 'Core hours &amp; prices sit in the pink box above.' : '기본 영업·가격 확인은 위 ‘먼저 확인해 둔 사실’에 있어요.'}</div>
             </div>
-            <div class="notes-hint" id="notesHint">${en ? 'No login · links/phone blocked · auto-hidden at 3 reports' : '로그인 없음 · 링크/전화번호 차단 · 부적절한 글은 확인 후 삭제'}</div>
-          </div>
-          <div class="notes-panel eden-panel" id="edenPanel" hidden>
-            <div class="eden-note-sub" style="margin:0 0 6px;color:#5f4719;font-weight:700;">${en ? 'Pickle AI reviewed public notes &amp; feedback.' : '참고 사항·현장 의견을 피클AI가 확인해 보았습니다.'}</div>
-            <div class="eden-note-body">${p.edenNote ? p.edenNote : (en ? "No extra note recorded for this spot yet.\nIf you've been, share a quick line under Guest's note!" : "아직 이 집엔 따로 적어 둔 확인 메모가 없어요.\n먼저 다녀오셨다면 오른쪽 ‘방문자 한 줄’에 남겨 주세요!")}</div>
-            <div class="eden-note-sub">${en ? 'Core hours &amp; prices sit in the pink box above.' : '기본 영업·가격 확인은 위 ‘먼저 확인해 둔 사실’에 있어요.'}</div>
+            <button type="button" class="notes-toggle" id="notesToggle"><span>${en ? '▸ Not gossiping, just a fair nag' : '▸ 뒷소리하기 싫은데 잔소린 하려고'}</span></button>
+            <div class="notes-panel" id="notesPanel" hidden style="margin-top:0;">
+              <div class="notes-list" id="notesList"></div>
+              <div class="notes-form">
+                <input type="text" maxlength="60" class="notes-input" id="notesInput" placeholder="${en ? 'e.g. Kimchi refill is self-serve' : '예: 아침 7시면 육수 끝남, 김치 셀프'}" />
+                <button type="button" class="notes-send" id="notesSend">${en ? 'Post' : '남기기'}</button>
+              </div>
+              <div class="notes-hint" id="notesHint">${en ? 'No login · links/phone blocked · auto-hidden at 3 reports' : '로그인 없음 · 링크/전화번호 차단 · 부적절한 글은 확인 후 삭제'}</div>
+            </div>
           </div>
         </div>
         <div class="verify-row">
