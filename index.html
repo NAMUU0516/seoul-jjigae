@@ -450,7 +450,7 @@
           <div style="min-width:0;flex:1 1 auto;"><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
           <button class="close-btn" type="button" id="closeSheet" aria-label="닫기">×</button>
         </div>
-        <div class="warn-hero"><div class="warn-k">${en?"Heads-up / Reality Check":"이 집의 배신 / 현실 포인트"}</div><div class="warn-v">${en ? (p.enSummary||p.trap) : p.trap}</div></div>
+        <div class="warn-hero"><div class="warn-k">${en?"Not gossiping, just a fair nag":"뒷소리하기 싫은데 잔소린 하려고"}</div><div class="warn-v">${en ? (p.enSummary||p.trap) : p.trap}</div></div>
         <div class="ledger">
           <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${en ? `${kindEn(p.kind)} ₩${(p.price||0).toLocaleString("en-US")}` : p.priceText}</span></div>
           <div class="l-row"><span class="l-k">${en?"Rating":"별점 온도차"}</span><span class="l-v">${en ? (p.enRating||p.rating) : p.rating}</span></div>
