@@ -53,6 +53,7 @@
     .gu-chip { display:inline-block; font-size:10px; font-weight:900; padding:2px 5px; border-radius:3px; background:#eae3d5; color:var(--ink); }
     .price-main { font-size:21px; font-weight:900; letter-spacing:-0.02em; line-height:1.1; color:var(--ink); }
     .price-unit { font-size:12px; font-weight:800; color:var(--muted); margin-left:1px; }
+    .price-main.na { font-size:15px; color:var(--muted); letter-spacing:-0.01em; }
     .tile-sub { font-size:11px; font-weight:700; color:var(--muted); margin-top:3px; }
     .trap-pill { display:inline-block; margin-top:8px; font-size:11px; font-weight:800; line-height:1.25; padding:3px 6px; border-radius:4px; background:var(--warn-bg); color:var(--warn); border:1px solid #ecc68c; word-break:break-word; }
     .trap-pill.closed { background:var(--short-bg); color:var(--short); border-color:#f3b5b0; }
@@ -451,7 +452,8 @@
         }
         return true;
       });
-      list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
+      const priceKey = p => (p.price > 0 ? p.price : 9999999);
+      list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || (priceKey(a)-priceKey(b)));
       const _cLen = ALL_SHOPS.filter(s=>(s.city||'서울')===activeCity).length; document.getElementById('countPill').textContent = LANG==='en' ? `Korea ${ALL_SHOPS.length} · ${cityLabel(activeCity)} ${_cLen}` : `전국 ${ALL_SHOPS.length} · ${activeCity} ${_cLen}곳`;
       
     const searchToggleBtn = document.getElementById('searchToggleBtn');
@@ -475,8 +477,8 @@
         return `<button class="tile ${isClosed?'closed-today':''}" type="button" data-id="${p.id}">
           <div>
             <div class="gu-row"><span class="gu-chip">${guLabel(p.gu)}</span>${off}<span class="tile-marks">${SAVED.has(p.id)?'📌':''}${VISITED.has(p.id)?'👣':''}</span></div>
-            <div class="price-main mono">${en ? '₩'+p.price.toLocaleString('en-US') : p.price.toLocaleString('ko-KR')+'<span class="price-unit">원</span>'}</div>
-            <div class="tile-sub">${en ? kindEn(p.kind) : p.kind+' · '+p.dong}</div>
+            <div class="price-main mono${p.price > 0 ? '' : ' na'}">${p.price > 0 ? (en ? '₩'+p.price.toLocaleString('en-US') : p.price.toLocaleString('ko-KR')+'<span class="price-unit">원</span>') : (en ? 'Price N/A' : '가격 미등록')}</div>
+            <div class="tile-sub">${en ? kindEn(p.kind) : [p.kind, (p.dong||'').trim()].filter(Boolean).join(' · ')}</div>
             <div class="trap-pill ${bc}">${b}</div>
           </div>
           <div class="tile-bottom"><div class="tile-name">${p.name}</div></div>
@@ -501,7 +503,7 @@
         </div>
         <div class="warn-hero"><div class="warn-k">${en?"Verified note":"먼저 확인해 둔 사실"}</div><div class="warn-v">${en ? (p.enSummary||p.trap) : p.trap}</div></div>
         <div class="ledger">
-          <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${en ? `${kindEn(p.kind)} ₩${(p.price||0).toLocaleString("en-US")}` : p.priceText}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${en ? (p.price > 0 ? `${kindEn(p.kind)} ₩${p.price.toLocaleString("en-US")}` : 'Price N/A') : p.priceText}</span></div>
           <div class="l-row"><span class="l-k">${en?"Rating":"별점 온도차"}</span><span class="l-v">${en ? (p.enRating||p.rating) : p.rating}</span></div>
           <div class="l-row"><span class="l-k">${en?"Status":"현실 반응"}</span><span class="l-v">${en ? (p.enStatus||p.verdict) : p.verdict}</span></div>
           <div class="l-row"><span class="l-k">${en?"Hours":"영업시간"}</span><span class="l-v">${en ? (p.enHours||p.hours) : p.hours}</span></div>
