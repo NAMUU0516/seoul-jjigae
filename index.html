@@ -278,7 +278,10 @@
         });
         if (!res.ok) return;
         const rows = await res.json();
-        rows.forEach(r => { STATS_MAP[r.shop_id] = { saves: r.saves||0, visits: r.visits||0, tags: r.tags||{} }; });
+        rows.forEach(r => {
+          if (!r || String(r.shop_id).startsWith('__app_')) return;
+          STATS_MAP[r.shop_id] = { saves: r.saves||0, visits: r.visits||0, tags: r.tags||{} };
+        });
       } catch(_) {}
     }
     async function bumpStat(shopId, kind, delta) {
@@ -291,12 +294,51 @@
         if (!res.ok) return null;
         const row = await res.json();
         if (row && row.shop_id) {
+          if (String(row.shop_id).startsWith('__app_')) return row;
           STATS_MAP[row.shop_id] = { saves: row.saves||0, visits: row.visits||0, tags: row.tags||{} };
           return STATS_MAP[row.shop_id];
         }
       } catch(_) {}
       return null;
     }
+    
+    // === 익명 방문·홈화면 설치 집계 (sentinel shop_id: __app_*) ===
+    function kstDate() {
+      return new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+    }
+    function initAppTracking() {
+      try {
+        const today = kstDate();
+        const visitKey = 'bapgap_last_visit_' + SB_APP;
+        const installKey = 'bapgap_installed_' + SB_APP;
+        // 1) 하루 1회 순방문 (기기·브라우저별, KST 날짜 기준)
+        try {
+          if (localStorage.getItem(visitKey) !== today) {
+            localStorage.setItem(visitKey, today);
+            bumpStat('__app_day_' + today, 'visits', 1);
+            bumpStat('__app_total__', 'visits', 1);
+          }
+        } catch(_) { /* localStorage 불가(시크릿 모드 등)면 중복 집계를 막기 위해 생략 */ }
+        // 2) 홈 화면 설치 (기기당 1회)
+        let installDone = false;
+        function recordInstallOnce() {
+          if (installDone) return;
+          try {
+            if (localStorage.getItem(installKey) === '1') return;
+            localStorage.setItem(installKey, '1');
+          } catch(_) { return; }
+          installDone = true;
+          bumpStat('__app_total__', 'saves', 1);
+          bumpStat('__app_day_' + kstDate(), 'saves', 1);
+        }
+        window.addEventListener('appinstalled', recordInstallOnce); // Android Chrome
+        try {
+          const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+          if (standalone) recordInstallOnce(); // iOS Safari 등 standalone 실행
+        } catch(_) {}
+      } catch(_) {}
+    }
+    initAppTracking();
     
     async function loadNotes(shopId) {
       try {
